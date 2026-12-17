@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T21:12:19+00:00",
-  "count": 947,
+  "updated_at": "2026-12-17T06:03:07+00:00",
+  "count": 960,
   "deals": [
     {
       "id": "56813b07d2293192",
@@ -29,6 +29,20 @@
       "ends_at": null,
       "first_seen": "2026-11-25T14:32:50+00:00",
       "link": "https://www.jumia.com.ng/fashion-5pcs-women-quartz-watch-set-wristwatch-earrings-necklace-ring-419019312.html"
+    },
+    {
+      "id": "4bfd84b7d74b1f07",
+      "store": "Jumia",
+      "title": "3-Piece Gold Plated Crystal Jewelry Set - Ring, Pendant Necklace & Stud Earrings, Square Design with Zircon Stones",
+      "category": "Fashion",
+      "price": 1650,
+      "old_price": 14300,
+      "discount_percent": 88,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/27/3787914/1.jpg?4588",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-26T13:59:45+00:00",
+      "link": "https://www.jumia.com.ng/fashion-3-piece-gold-plated-crystal-jewelry-set-ring-pendant-necklace-stud-earrings-square-design-with-zircon-stones-419787372.html"
     },
     {
       "id": "f8045754fd9f4ceb",
@@ -318,7 +332,7 @@
       "price": 3580,
       "old_price": 17971,
       "discount_percent": 80,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/12/1433601/1.jpg?7906",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/12/1433601/1.jpg?7906",
       "promo_code": null,
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:46+00:00",
@@ -437,6 +451,20 @@
       "link": "https://www.jumia.com.ng/seamergo-seamergo-waterproof-reusable-food-storage-handbag-for-office-school-picnic-outdoor-grey-419452556.html"
     },
     {
+      "id": "49072d3767703f3e",
+      "store": "Jumia",
+      "title": "Dual Lens Solar Powered Smart Alarm Ptz Security Camera",
+      "category": "Electronics",
+      "price": 45999,
+      "old_price": 210000,
+      "discount_percent": 78,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/75/3092814/1.jpg?3983",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-19T13:24:11+00:00",
+      "link": "https://www.jumia.com.ng/generic-dual-lens-solar-powered-smart-alarm-ptz-security-camera-418290357.html"
+    },
+    {
       "id": "08208351d8ed3ead",
       "store": "Jumia",
       "title": "Dragon Monster Rechargeable Metal Hair Clipper - Gold",
@@ -449,6 +477,20 @@
       "ends_at": null,
       "first_seen": "2026-11-03T17:16:53+00:00",
       "link": "https://www.jumia.com.ng/generic-dragon-monster-rechargeable-metal-hair-clipper-gold-419140493.html"
+    },
+    {
+      "id": "62fe433c3aa7087a",
+      "store": "Jumia",
+      "title": "QCWOLVES 9/12/15W Rechargeable LED Light Bulb, Energy Saving Bulb, Portable Emergency Light Bulb for Power Outage, Camping, Hurricane, Indoor & Outdoor Use",
+      "category": "Home & Kitchen",
+      "price": 2866,
+      "old_price": 12802,
+      "discount_percent": 77,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/54/4096914/1.jpg?6751",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-29T21:00:24+00:00",
+      "link": "https://www.jumia.com.ng/qcwolves-91215w-rechargeable-led-light-bulb-energy-saving-bulb-portable-emergency-light-bulb-for-power-outage-camping-hurricane-indoor-outdoor-use-419690445.html"
     },
     {
       "id": "cc4f71ea7bd24f52",
@@ -729,6 +771,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:26+00:00",
       "link": "https://www.jumia.com.ng/wakeview-v8-live-sound-card-usb-external-audio-mixer-with-12-sound-effects-dual-device-support-for-karaoke-live-streaming-recording-voice-chat-410258424.html"
+    },
+    {
+      "id": "81e8f1bb54bf08b2",
+      "store": "Jumia",
+      "title": "KETECH 7 Speed Electric Hand Mixer  Egg Beater Cake Baking Whisk",
+      "category": "Home & Kitchen",
+      "price": 7698,
+      "old_price": 28800,
+      "discount_percent": 73,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/13/1143024/1.jpg?1338",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-03T13:25:40+00:00",
+      "link": "https://www.jumia.com.ng/ketech-7-speed-electric-hand-mixer-egg-beater-cake-baking-whisk-420341131.html"
     },
     {
       "id": "d83878bf2c1f3126",
@@ -2264,7 +2320,7 @@
       "price": 8990,
       "old_price": 22000,
       "discount_percent": 59,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/87/8790914/1.jpg?5780",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/87/8790914/1.jpg?5780",
       "promo_code": null,
       "ends_at": null,
       "first_seen": "2026-10-23T13:02:14+00:00",
@@ -2509,20 +2565,6 @@
       "link": "https://www.jumia.com.ng/aidailu-mens-turtleneck-formal-long-sleeve-male-henleys-vintage-shirts-brown-409026465.html"
     },
     {
-      "id": "667dcbe07a53e6c3",
-      "store": "Jumia",
-      "title": "Basix Professional Wireless Lavalier Lapel Microphone for iPhone, Lapel Mic Plug and Play Wireless Mic Noise Reduction Mini Microphone for Video Recording Interview Podcast Vlog YouTube Tiktok",
-      "category": "Electronics",
-      "price": 6400,
-      "old_price": 15120,
-      "discount_percent": 57,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/03/7076914/1.jpg?8884",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-10T08:53:16+00:00",
-      "link": "https://www.jumia.com.ng/basix-professional-wireless-lavalier-lapel-microphone-for-iphone-lapel-mic-plug-and-play-wireless-mic-noise-reduction-mini-microphone-for-video-recording-interview-podcast-vlog-youtube-tiktok-419670730.html"
-    },
-    {
       "id": "d2c176b0f8b0444a",
       "store": "Jumia",
       "title": "LP LP-XY6A 2.1 Channel sound bar with woofer, speakers for home,Bluetooth,USB,AUX,LED,SD,FM",
@@ -2619,6 +2661,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
       "link": "https://www.jumia.com.ng/generic-1.4l-portable-stainless-steel-2-layer-lunch-boxblue-419474684.html"
+    },
+    {
+      "id": "14f0cd9effebb87a",
+      "store": "Jumia",
+      "title": "Fashion Ladies Shoes Women Shoes Sneakers Women",
+      "category": "Fashion",
+      "price": 3800,
+      "old_price": 8800,
+      "discount_percent": 56,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/61/8993553/1.jpg?8254",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-17T06:02:47+00:00",
+      "link": "https://www.jumia.com.ng/fashion-fashion-ladies-shoes-women-shoes-sneakers-women-355399816.html"
     },
     {
       "id": "2c371745a54f93c1",
@@ -2719,20 +2775,6 @@
       "link": "https://www.jumia.com.ng/hithium-heroee-2kwh-portable-power-supply-power-station-for-home-backup-outdoor-411309791.html"
     },
     {
-      "id": "cea3be3acd9324ff",
-      "store": "Jumia",
-      "title": "Basix Wireless Lavalier Microphone for iPhone Android USB-C Microphone with Noise Reduction for Live Streaming Interviews mini mic",
-      "category": "Electronics",
-      "price": 6630,
-      "old_price": 15120,
-      "discount_percent": 56,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/38/1993914/1.jpg?5587",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-10T08:53:16+00:00",
-      "link": "https://www.jumia.com.ng/basix-wireless-lavalier-microphone-for-iphone-android-usb-c-microphone-with-noise-reduction-for-live-streaming-interviews-mini-mic-419399183.html"
-    },
-    {
       "id": "f2977f5e2d522589",
       "store": "Jumia",
       "title": "TOUPHY Hair Clippers for Men Professional - Cordless&Corded Barber Clippers for Hair Cutting & Grooming",
@@ -2759,6 +2801,20 @@
       "ends_at": null,
       "first_seen": "2026-12-04T23:20:01+00:00",
       "link": "https://www.jumia.com.ng/fashion-fashion-ladies-shoes-anti-slip-women-shoes-sneakers-women-362989859.html"
+    },
+    {
+      "id": "667dcbe07a53e6c3",
+      "store": "Jumia",
+      "title": "Basix Professional Wireless Lavalier Lapel Microphone for iPhone, Lapel Mic Plug and Play Wireless Mic Noise Reduction Mini Microphone for Video Recording Interview Podcast Vlog YouTube Tiktok",
+      "category": "Electronics",
+      "price": 6650,
+      "old_price": 15120,
+      "discount_percent": 56,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/03/7076914/1.jpg?8884",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-10T08:53:16+00:00",
+      "link": "https://www.jumia.com.ng/basix-professional-wireless-lavalier-lapel-microphone-for-iphone-lapel-mic-plug-and-play-wireless-mic-noise-reduction-mini-microphone-for-video-recording-interview-podcast-vlog-youtube-tiktok-419670730.html"
     },
     {
       "id": "c43c917e26b3386b",
@@ -2983,6 +3039,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
       "link": "https://www.jumia.com.ng/generic-2-batteries-drill-set-21v-impact-drill-of-accessories-with-lithium-battery-screwdriver-drill-set-toolbox-charging-drill-set-419868015.html"
+    },
+    {
+      "id": "cea3be3acd9324ff",
+      "store": "Jumia",
+      "title": "Basix Wireless Lavalier Microphone for iPhone Android USB-C Microphone with Noise Reduction for Live Streaming Interviews mini mic",
+      "category": "Electronics",
+      "price": 6850,
+      "old_price": 15120,
+      "discount_percent": 54,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/38/1993914/1.jpg?5587",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-10T08:53:16+00:00",
+      "link": "https://www.jumia.com.ng/basix-wireless-lavalier-microphone-for-iphone-android-usb-c-microphone-with-noise-reduction-for-live-streaming-interviews-mini-mic-419399183.html"
     },
     {
       "id": "93a9663186e7247f",
@@ -3783,20 +3853,6 @@
       "link": "https://www.jumia.com.ng/akt-1.5mm-single-core-pvc-electric-wire-oxygen-free-copper-cable-450750v-100m-roll-for-indoor-wiring-420540169.html"
     },
     {
-      "id": "9080c9525c9ce618",
-      "store": "Jumia",
-      "title": "Basix Wireless Lavalier Microphone,wireless microphone for phones ，Type-C Interface with Intelligent Noise Reduction, Phone Mic for Live Streaming, Short Videos, Vlogs, Outdoor Interviews & Online Classes, Auto Pairing, No Bluetooth Required",
-      "category": "Electronics",
-      "price": 6400,
-      "old_price": 12960,
-      "discount_percent": 50,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/88/6056914/1.jpg?1073",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-11-09T13:32:58+00:00",
-      "link": "https://www.jumia.com.ng/basix-wireless-lavalier-microphonewireless-microphone-for-phones-type-c-interface-with-intelligent-noise-reduction-phone-mic-for-live-streaming-short-videos-vlogs-outdoor-interviews-online-classes-auto-pairing-no-bluetooth-required-419650688.html"
-    },
-    {
       "id": "a1658277b7fb9d22",
       "store": "Jumia",
       "title": "Black Classic 6in1 led light complete",
@@ -4175,6 +4231,20 @@
       "link": "https://www.jumia.com.ng/generic-5-piece-matte-black-adhesive-corner-shower-caddy-organizer-set-420165715.html"
     },
     {
+      "id": "9080c9525c9ce618",
+      "store": "Jumia",
+      "title": "Basix Wireless Lavalier Microphone,wireless microphone for phones ，Type-C Interface with Intelligent Noise Reduction, Phone Mic for Live Streaming, Short Videos, Vlogs, Outdoor Interviews & Online Classes, Auto Pairing, No Bluetooth Required",
+      "category": "Electronics",
+      "price": 6650,
+      "old_price": 12960,
+      "discount_percent": 48,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/88/6056914/1.jpg?1073",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-09T13:32:58+00:00",
+      "link": "https://www.jumia.com.ng/basix-wireless-lavalier-microphonewireless-microphone-for-phones-type-c-interface-with-intelligent-noise-reduction-phone-mic-for-live-streaming-short-videos-vlogs-outdoor-interviews-online-classes-auto-pairing-no-bluetooth-required-419650688.html"
+    },
+    {
       "id": "4929e9acc58358c1",
       "store": "Jumia",
       "title": "3 Lens 4G Solar CCTV Camera – Wireless Outdoor PTZ Security Camera with Night Vision, Motion Detection, SIM Card & V380 Pro App",
@@ -4229,6 +4299,20 @@
       "ends_at": null,
       "first_seen": "2026-10-30T01:22:38+00:00",
       "link": "https://www.jumia.com.ng/onleeu-long-lasting-eau-de-parfum-for-men-and-women-100ml-nafdac-02-4676-43933781.html"
+    },
+    {
+      "id": "17198f3bb39c44cb",
+      "store": "Jumia",
+      "title": "Deal Long Lasting Eau De Parfum - 100ml  NAFDAC -  02-4889",
+      "category": "Beauty & Health",
+      "price": 6444,
+      "old_price": 12500,
+      "discount_percent": 48,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/08/733934/1.jpg?3650",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-03T21:04:21+00:00",
+      "link": "https://www.jumia.com.ng/deal-long-lasting-eau-de-parfum-100ml-nafdac-02-4889-43933780.html"
     },
     {
       "id": "f38cc86091c70947",
@@ -4861,6 +4945,20 @@
       "link": "https://www.jumia.com.ng/generic-lightweight-portable-tripod-stand-with-remote-control-379348459.html"
     },
     {
+      "id": "b4d174cf965a2c97",
+      "store": "Jumia",
+      "title": "CYFAZA 10 Packs Adhesive Hooks Wall Hooks For Hanging Heavy Duty Stainless, Waterproof Oilproof Utility Hooks for Towel Coat Keys Bathroom Shower Kitchen Wardrobe",
+      "category": "Home & Kitchen",
+      "price": 1999,
+      "old_price": 3600,
+      "discount_percent": 44,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/24/6451804/1.jpg?9616",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-27T13:07:29+00:00",
+      "link": "https://www.jumia.com.ng/cyfaza-10-packs-adhesive-hooks-wall-hooks-for-hanging-heavy-duty-stainless-waterproof-oilproof-utility-hooks-for-towel-coat-keys-bathroom-shower-kitchen-wardrobe-408154642.html"
+    },
+    {
       "id": "1e6558566c2ce397",
       "store": "Jumia",
       "title": "Hot Hair Straightener Comb",
@@ -4957,6 +5055,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:56+00:00",
       "link": "https://www.jumia.com.ng/zealot-s32-portable-bluetooth-speaker-419231729.html"
+    },
+    {
+      "id": "1118aa40b273d788",
+      "store": "Jumia",
+      "title": "6Inch LED Selfie Ring Light & Tripod Stand 2 Phone Holders",
+      "category": "Phones",
+      "price": 6174,
+      "old_price": 11025,
+      "discount_percent": 44,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/76/6787663/1.jpg?1325",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-30T01:21:28+00:00",
+      "link": "https://www.jumia.com.ng/generic-6inch-led-selfie-ring-light-tripod-stand-2-phone-holders-366787667.html"
     },
     {
       "id": "80cd6ca161c3bf74",
@@ -8081,6 +8193,20 @@
       "link": "https://www.jumia.com.ng/golden-terra-700ml-soya-oil-402302006.html"
     },
     {
+      "id": "1abacfa8477cdd69",
+      "store": "Jumia",
+      "title": "Cotton Club AUD DE PERFUME NAFDAC NO - 02-4340",
+      "category": "Beauty & Health",
+      "price": 3150,
+      "old_price": 4500,
+      "discount_percent": 30,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/44/7081024/1.jpg?8000",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-30T01:22:38+00:00",
+      "link": "https://www.jumia.com.ng/cotton-club-aud-de-perfume-nafdac-no-02-4340-420180744.html"
+    },
+    {
       "id": "f7a63633b52e9dcf",
       "store": "Jumia",
       "title": "Yinowo 50000 mAh power bank 22.5W Super Fast Charge & LED Light for Outages",
@@ -8261,20 +8387,6 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:14:58+00:00",
       "link": "https://www.jumia.com.ng/closeup-antibacterial-zinc-toothpaste-130g-x-6-99370522.html"
-    },
-    {
-      "id": "b7115ca688aec33b",
-      "store": "Jumia",
-      "title": "No six Pieces in 1 Quality socks lovely",
-      "category": "Fashion",
-      "price": 1125,
-      "old_price": 1580,
-      "discount_percent": 28,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/60/2808914/1.jpg?4831",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-11-26T13:59:45+00:00",
-      "link": "https://www.jumia.com.ng/no-six-pieces-in-1-quality-socks-lovely-419808206.html"
     },
     {
       "id": "c75137a3cf38eb7c",
@@ -8807,6 +8919,20 @@
       "ends_at": null,
       "first_seen": "2026-12-16T21:11:52+00:00",
       "link": "https://www.jumia.com.ng/gordons-pink-berry-750ml-201829250.html"
+    },
+    {
+      "id": "d9e7d281a09ad7ba",
+      "store": "Jumia",
+      "title": "LM 42cm 2-Tier Dish Rack Drainer with 2 Drain Trays, Cutlery Holder & Cutting Board Holder - Black",
+      "category": "Home & Kitchen",
+      "price": 21369,
+      "old_price": 29318,
+      "discount_percent": 27,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/43/5026814/1.jpg?6275",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-15T15:42:24+00:00",
+      "link": "https://www.jumia.com.ng/lm-42cm-2-tier-dish-rack-drainer-with-2-drain-trays-cutlery-holder-cutting-board-holder-black-418620534.html"
     },
     {
       "id": "2d5eca46fa5992d4",
@@ -9789,6 +9915,20 @@
       "link": "https://www.jumia.com.ng/xiaomi-redmi-15c-6.9-6gbram128gb-rom-android-15-orange-419791725.html"
     },
     {
+      "id": "c46dc989c03634ef",
+      "store": "Jumia",
+      "title": "Xiaomi Redmi 15C 6.9'' 6GBRAM/128GB ROM Android 15 -Mint Green",
+      "category": "Phones",
+      "price": 190505,
+      "old_price": 250000,
+      "discount_percent": 23,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/06/1197914/1.jpg?2173",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:14+00:00",
+      "link": "https://www.jumia.com.ng/xiaomi-redmi-15c-6.9-6gbram128gb-rom-android-15-mint-green-419791160.html"
+    },
+    {
       "id": "3847f0b1a099f55e",
       "store": "Jumia",
       "title": "Binatone 18 Inches (RCFM 1875) Rechargeable Fan Manual - Black",
@@ -10067,6 +10207,20 @@
       "ends_at": null,
       "first_seen": "2026-10-29T09:07:40+00:00",
       "link": "https://www.jumia.com.ng/samsung-50-4k-uhd-smart-tv-crystal-processor-4kknox-security-motion-xcelerator-smartthings-hub-q-symphony-ots-lite-ai-energy-mode-ai-upscalebixby-allm-bluetooth-5.3-wi-fi-5-1-usb-3-hdmi-419958065.html"
+    },
+    {
+      "id": "b7115ca688aec33b",
+      "store": "Jumia",
+      "title": "No six Pieces in 1 Quality socks lovely",
+      "category": "Fashion",
+      "price": 1225,
+      "old_price": 1580,
+      "discount_percent": 22,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/60/2808914/1.jpg?4831",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-26T13:59:45+00:00",
+      "link": "https://www.jumia.com.ng/no-six-pieces-in-1-quality-socks-lovely-419808206.html"
     },
     {
       "id": "40bbed8197ad8a24",
@@ -10431,6 +10585,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:14:51+00:00",
       "link": "https://www.jumia.com.ng/fashion-unlimited-baggy-joggers-350468256.html"
+    },
+    {
+      "id": "91173539c18f785e",
+      "store": "Jumia",
+      "title": "Vaseline Vaseline Even Tone Lotion 400Ml (Pack Of 2)",
+      "category": "Beauty & Health",
+      "price": 8675,
+      "old_price": 11111,
+      "discount_percent": 21,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/88/9258814/1.jpg?0842",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-30T01:22:38+00:00",
+      "link": "https://www.jumia.com.ng/vaseline-vaseline-even-tone-lotion-400ml-pack-of-2-418852988.html"
     },
     {
       "id": "50bcd3efd10ebe46",
@@ -12841,6 +13009,20 @@
       "link": "https://www.jumia.com.ng/tanqueray-ten-70cl-395492493.html"
     },
     {
+      "id": "3127bd19efa4a75b",
+      "store": "Jumia",
+      "title": "Hc Rechargeable Standing Fan(168F) + Solar panel-White",
+      "category": "Home & Kitchen",
+      "price": 37647,
+      "old_price": 42059,
+      "discount_percent": 10,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/55/3448404/1.jpg?1502",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-17T06:02:17+00:00",
+      "link": "https://www.jumia.com.ng/solar-compatible-rechargeable-standing-fan-c168-white-hc-mpg10224736.html"
+    },
+    {
       "id": "c1ae2b2285c449b7",
       "store": "Jumia",
       "title": "Oraimo PowerNova Q21 Power Bank 20000mAh 22.5W Fast Charging  Smart Digital Display",
@@ -13055,10 +13237,10 @@
       "title": "Lagos to London one-way flight, 26 Dec (1 stop)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 465825,
-      "old_price": 465825,
+      "price": 465640,
+      "old_price": 465640,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LOS2612LON1?t=WB17982963001798352400000995LOSKGLLHR_2678603f3e4b687fe3938d659cfba465_28410&search_date=16122026&expected_price_uuid=01a27f63-2762-8031-6bd7-06dae24cb3d0&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=D4iry9gcyJBtF3trI7dx2w&expected_price_source=share&expected_price_currency=ngn&expected_price=465825&marker=585767",
+      "link": "https://www.aviasales.com/search/LOS2612LON1?t=WB17982963001798352400000995LOSKGLLHR_2678603f3e4b687fe3938d659cfba465_28410&search_date=16122026&expected_price_uuid=01a27f63-2762-8031-6bd7-06dae24cb3d0&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=D4iry9gcyJBtF3trI7dx2w&expected_price_source=share&expected_price_currency=ngn&expected_price=465640&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZjVkOGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4ZmI0ZDkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPUyDihpIgTE9OPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TGFnb3MgdG8gTG9uZG9uPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzNzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+4pyIIEZMSUdIVCBERUFMPC90ZXh0Pjwvc3ZnPg==",
       "ends_at": null
     },
@@ -13067,22 +13249,22 @@
       "title": "Abuja to London one-way flight, 25 Jan (1 stop)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 526090,
-      "old_price": 526090,
+      "price": 525881,
+      "old_price": 525881,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/ABV2501LON1?t=ET18008604001800942000001420ABVADDLGW_4112f485de59543cc95feea0edf6526e_32085&search_date=16122026&expected_price_uuid=01a27faa-f6b4-8030-e2c8-47c156995601&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=l8ShjsIzj8leOkA-PCI7Kw&expected_price_source=share&expected_price_currency=ngn&expected_price=526090&marker=585767",
+      "link": "https://www.aviasales.com/search/ABV2501LON1?t=ET18008604001800942000001420ABVADDLGW_4112f485de59543cc95feea0edf6526e_32085&search_date=16122026&expected_price_uuid=01a27faa-f6b4-8030-e2c8-47c156995601&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=l8ShjsIzj8leOkA-PCI7Kw&expected_price_source=share&expected_price_currency=ngn&expected_price=525881&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZjVkOGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4ZmI0ZDkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkFCViDihpIgTE9OPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+QWJ1amEgdG8gTG9uZG9uPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzNzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+4pyIIEZMSUdIVCBERUFMPC90ZXh0Pjwvc3ZnPg==",
       "ends_at": null
     },
     {
       "id": "travel-lon-los",
-      "title": "London to Lagos one-way flight, 03 Mar (2 stops)",
+      "title": "London to Lagos one-way flight, 24 Feb (2 stops)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 491486,
-      "old_price": 491486,
+      "price": 453785,
+      "old_price": 453785,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LON0303LOS1?t=AT18040761001804183500001730STNLISCMNLOS_7132da14726498bc1d41264b5f9c2a17_29824&search_date=15122026&expected_price_uuid=01a279cb-68c4-8030-ea61-c45ae4287022&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Vh6u_pyWt86CtnpvbsQKFA&expected_price_source=share&expected_price_currency=ngn&expected_price=491486&marker=585767",
+      "link": "https://www.aviasales.com/search/LON2402LOS1?t=AT18034713001803533400000975STNLISCMNLOS_e2a746cc8b3258fa6de5d2ceb0b7774d_27688&search_date=16122026&expected_price_uuid=01a280d8-3d34-8040-a80c-7c65b2f85b10&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kCKpruCsg7tCBI8SgguCuA&expected_price_source=share&expected_price_currency=ngn&expected_price=453785&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwZjdhNGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3ZmQxYTYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPTiDihpIgTE9TPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TG9uZG9uIHRvIExhZ29zPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzNzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+4pyIIEZMSUdIVCBERUFMPC90ZXh0Pjwvc3ZnPg==",
       "ends_at": null
     },
@@ -13115,10 +13297,10 @@
       "title": "Lagos to Accra one-way flight, 26 Dec (direct)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 283053,
-      "old_price": 283053,
+      "price": 282940,
+      "old_price": 282940,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LOS2612ACC1?t=AW17983158001798315800000060LOSACC_ce10c8801587f9c83b12407a0678a36a_17263&search_date=16122026&expected_price_uuid=01a27f68-996b-8030-6aec-69a8cb031efb&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=Iwtina58ZjrSet811TOaxw&expected_price_source=share&expected_price_currency=ngn&expected_price=283053&marker=585767",
+      "link": "https://www.aviasales.com/search/LOS2612ACC1?t=AW17983158001798315800000060LOSACC_ce10c8801587f9c83b12407a0678a36a_17263&search_date=16122026&expected_price_uuid=01a27f68-996b-8030-6aec-69a8cb031efb&static_fare_key=TY%7CP0%7CH1%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=Iwtina58ZjrSet811TOaxw&expected_price_source=share&expected_price_currency=ngn&expected_price=282940&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNhOTQxMmMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmMGEwN2EiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPUyDihpIgQUNDPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TGFnb3MgdG8gQWNjcmE8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjM3MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIj7inIggRkxJR0hUIERFQUw8L3RleHQ+PC9zdmc+",
       "ends_at": null
     },
@@ -13139,10 +13321,10 @@
       "title": "Lagos to Port Harcourt one-way flight, 16 Jan (direct)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 92077,
-      "old_price": 92077,
+      "price": 92040,
+      "old_price": 92040,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LOS1601PHC1?t=Q918001170001800122400000090LOSPHC_fdd4c42718f9013100de3f1984ad6ed3_5562&search_date=16122026&expected_price_uuid=01a27d6d-6bb1-8031-2a53-8c5490411b27&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YW3FBKe-2nHZ2a3Z-garNw&expected_price_source=share&expected_price_currency=ngn&expected_price=92077&marker=585767",
+      "link": "https://www.aviasales.com/search/LOS1601PHC1?t=Q918001170001800122400000090LOSPHC_fdd4c42718f9013100de3f1984ad6ed3_5562&search_date=16122026&expected_price_uuid=01a27d6d-6bb1-8031-2a53-8c5490411b27&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YW3FBKe-2nHZ2a3Z-garNw&expected_price_source=share&expected_price_currency=ngn&expected_price=92040&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZDZjOGYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4Y2NiZTAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPUyDihpIgUEhDPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TGFnb3MgdG8gUG9ydCBIYXJjb3VydDwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMzcyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPuKciCBGTElHSFQgREVBTDwvdGV4dD48L3N2Zz4=",
       "ends_at": null
     },
