@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T20:10:07+00:00",
-  "count": 954,
+  "updated_at": "2026-12-20T23:40:31+00:00",
+  "count": 955,
   "deals": [
     {
       "id": "f8045754fd9f4ceb",
@@ -297,20 +297,6 @@
       "link": "https://www.jumia.com.ng/kingnote-2.19inch-c90pro-ultra-3-smartwatch-native-storm-waterproof-black-401860351.html"
     },
     {
-      "id": "7ed26a2ebd96f4ac",
-      "store": "Jumia",
-      "title": "QCWOLVES Wall Light LED Indoor, Modern LED Wall Lamp, 6W  Bedroom Wall Sconce RGB Light for Hallway Living Room",
-      "category": "Other",
-      "price": 3120,
-      "old_price": 16661,
-      "discount_percent": 81,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/34/1296914/1.jpg?8821",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-12T19:45:42+00:00",
-      "link": "https://www.jumia.com.ng/qcwolves-wall-light-led-indoor-modern-led-wall-lamp-6w-bedroom-wall-sconce-rgb-light-for-hallway-living-room-419692143.html"
-    },
-    {
       "id": "a182b734c9b14176",
       "store": "Jumia",
       "title": "2NLF 5G Wifi Security Cameras With LED Alarm 1080p Black",
@@ -580,7 +566,7 @@
       "id": "81e8f1bb54bf08b2",
       "store": "Jumia",
       "title": "KETECH 7 Speed Electric Hand Mixer  Egg Beater Cake Baking Whisk",
-      "category": "Other",
+      "category": "Home & Kitchen",
       "price": 6590,
       "old_price": 28800,
       "discount_percent": 77,
@@ -645,6 +631,20 @@
       "ends_at": null,
       "first_seen": "2026-12-12T19:45:42+00:00",
       "link": "https://www.jumia.com.ng/fashion-childrens-canvas-shoes-toddler-shoes-non-slip-footwear-419085418.html"
+    },
+    {
+      "id": "7ed26a2ebd96f4ac",
+      "store": "Jumia",
+      "title": "QCWOLVES Wall Light LED Indoor, Modern LED Wall Lamp, 6W  Bedroom Wall Sconce RGB Light for Hallway Living Room",
+      "category": "Other",
+      "price": 3879,
+      "old_price": 16661,
+      "discount_percent": 76,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/34/1296914/1.jpg?8821",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-12T19:45:42+00:00",
+      "link": "https://www.jumia.com.ng/qcwolves-wall-light-led-indoor-modern-led-wall-lamp-6w-bedroom-wall-sconce-rgb-light-for-hallway-living-room-419692143.html"
     },
     {
       "id": "8ca8849f445b4a8d",
@@ -1205,6 +1205,20 @@
       "ends_at": null,
       "first_seen": "2026-10-15T04:47:55+00:00",
       "link": "https://www.jumia.com.ng/lvymb-mens-professional-football-boots-high-top-soccer-cleats-lightweight-anti-slip-training-shoes-neon-orange-418929181.html"
+    },
+    {
+      "id": "9a86151a0847baf3",
+      "store": "Jumia",
+      "title": "Bluetooth speaker, portable card-inserting wireless subwoofer, large speaker for outdoor use",
+      "category": "Electronics",
+      "price": 36750,
+      "old_price": 117600,
+      "discount_percent": 68,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/27/4943914/1.jpg?1593",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:26+00:00",
+      "link": "https://www.jumia.com.ng/generic-bluetooth-speaker-portable-card-inserting-wireless-subwoofer-large-speaker-for-outdoor-use-419349472.html"
     },
     {
       "id": "565df5565709914a",
@@ -9565,20 +9579,6 @@
       "link": "https://www.jumia.com.ng/zealot-s38-3d-hifi-stereo-sound-bluetooth-powerful-speaker-418728344.html"
     },
     {
-      "id": "8985697c6e30bb9b",
-      "store": "Jumia",
-      "title": "Lord's DRY GIN - 75CL",
-      "category": "Groceries",
-      "price": 2547,
-      "old_price": 3425,
-      "discount_percent": 25,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/73/2122024/1.jpg?6790",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-09T01:55:34+00:00",
-      "link": "https://www.jumia.com.ng/lords-dry-gin-75cl-420221237.html"
-    },
-    {
       "id": "4358141cac3d8d93",
       "store": "Jumia",
       "title": "Ketel One Vodka 1L Bottle",
@@ -12323,6 +12323,20 @@
       "link": "https://www.jumia.com.ng/closeup-electronic-toothbrush-pink-419708120.html"
     },
     {
+      "id": "59e5599ca196706b",
+      "store": "Jumia",
+      "title": "Vaseline Blueseal Petroleum Jelly 400ml",
+      "category": "Groceries",
+      "price": 3330,
+      "old_price": 3821,
+      "discount_percent": 12,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/27/852389/1.jpg?2467",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-03T13:25:40+00:00",
+      "link": "https://www.jumia.com.ng/vaseline-blueseal-petroleum-jelly-400ml-98325872.html"
+    },
+    {
       "id": "1c3b32fea7aa0637",
       "store": "Jumia",
       "title": "Xiaomi REDMI A7 PRO - 6.9'' 4GB RAM/64GB ROM - Mist Blue",
@@ -13186,25 +13200,25 @@
     },
     {
       "id": "travel-lon-abv",
-      "title": "London to Abuja one-way flight, 30 Dec (2 stops)",
+      "title": "London to Abuja one-way flight, 25 Dec (2 stops)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 604696,
-      "old_price": 604696,
+      "price": 682989,
+      "old_price": 682989,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LON3012ABV1?t=AT17986647001798782600001905LTNVCECMNABV_19f6e4f8e04c5c5034125fa490ef7031_36480&search_date=13122026&expected_price_uuid=01a27160-0356-8031-6ac2-1c886a3c863d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EaKV2R7wnl3yJacJV--OKA&expected_price_source=share&expected_price_currency=ngn&expected_price=604696&marker=585767",
+      "link": "https://www.aviasales.com/search/LON2512ABV1?t=AH17982123001798500300004740LGWBCNALGABV_4cb71e3288111f5763f649efb3a44ab0_41445&search_date=14122026&expected_price_uuid=01a27267-f4e6-8031-20f3-7d5f25fa5c43&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8cOdAZlF0Nu9jevQaNpcug&expected_price_source=share&expected_price_currency=ngn&expected_price=682989&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMxZDZiNWEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM5ZmQzYjgiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPTiDihpIgQUJWPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TG9uZG9uIHRvIEFidWphPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzNzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+4pyIIEZMSUdIVCBERUFMPC90ZXh0Pjwvc3ZnPg==",
       "ends_at": null
     },
     {
       "id": "travel-los-dxb",
-      "title": "Lagos to Dubai one-way flight, 15 Feb (1 stop)",
+      "title": "Lagos to Dubai one-way flight, 08 Jan (1 stop)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 594535,
-      "old_price": 594535,
+      "price": 653887,
+      "old_price": 653887,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LOS1502DXB1?t=AT18027183001802783700000910LOSCMNDXB_af5b2db6736e303b34e053d3a40f6814_35867&search_date=13122026&expected_price_uuid=01a27122-bc89-8040-683a-f0ab4ab01eca&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=LYLejNEKndy2kkXKSbzbEA&expected_price_source=share&expected_price_currency=ngn&expected_price=594535&marker=585767",
+      "link": "https://www.aviasales.com/search/LOS0801DXB1?t=TC17994264001799548200001850LOSDARDXB_60f73d4557102c283abdc42e1d8010d2_39256&search_date=20122026&expected_price_uuid=01a29211-9b66-8031-259b-89e6c8bedace&static_fare_key=TY%7CP1%7CH0%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=1jtAh7ecHrJKUuYLBq4iNA&expected_price_source=share&expected_price_currency=ngn&expected_price=653887&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNiODY0MWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmM2MwNmIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPUyDihpIgRFhCPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TGFnb3MgdG8gRHViYWk8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjM3MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIj7inIggRkxJR0hUIERFQUw8L3RleHQ+PC9zdmc+",
       "ends_at": null
     },
