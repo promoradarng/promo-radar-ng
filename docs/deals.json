@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T06:53:19+00:00",
-  "count": 881,
+  "updated_at": "2026-12-28T19:12:44+00:00",
+  "count": 933,
   "deals": [
     {
       "id": "06e7f070d8d8b513",
@@ -143,20 +143,6 @@
       "link": "https://www.jumia.com.ng/wakeview-double-wireless-lavalier-microphone-mini-lapel-tie-mic-plug-play-noise-reduction-recording-microphone-for-iphone-ios-android-type-c-live-streaming-vlog-interview-410258585.html"
     },
     {
-      "id": "b8fe3147e2e17aab",
-      "store": "Jumia",
-      "title": "QCWOLVES 2L Industrial Food Blender with 2 Jar, 8500W 2-in-1 Food Jug Crusher Blender & Dry Grinder Blender for Smoothie, Ice Crush, Milkshake, Coffee/Spice Grind",
-      "category": "Home & Kitchen",
-      "price": 23800,
-      "old_price": 150000,
-      "discount_percent": 84,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/69/7179914/1.jpg?0752",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-23T00:33:07+00:00",
-      "link": "https://www.jumia.com.ng/qcwolves-2l-industrial-food-blender-with-2-jar-8500w-2-in-1-food-jug-crusher-blender-dry-grinder-blender-for-smoothie-ice-crush-milkshake-coffeespice-grind-419971796.html"
-    },
-    {
       "id": "4d092e7b728cd684",
       "store": "Jumia",
       "title": "QCWOLVES LED Strip Lights 5M, Smart Lighting Strips with App Remote Control, RGB Music Sync Color Changing LED Lights for Bedroom Living Room Kitchen Home Party Decor",
@@ -241,20 +227,6 @@
       "link": "https://www.jumia.com.ng/supdevice-3-in-1-usb-charging-cable-for-iphonetype-cmicro-usb-charger-cable-for-iphone-14-13-12-pro-max-xs-max-charger-cable-for-redmi-oneplus-samsung-usb-c-mobile-phones-black-420050856.html"
     },
     {
-      "id": "2fd8ec5d1a442c37",
-      "store": "Jumia",
-      "title": "Phone Stand Adjustable Swivel Desktop Metal Tablet Stand",
-      "category": "Phones",
-      "price": 1757,
-      "old_price": 9600,
-      "discount_percent": 81,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/40/2299814/1.jpg?1109",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-04T01:12:11+00:00",
-      "link": "https://www.jumia.com.ng/generic-phone-stand-adjustable-swivel-desktop-metal-tablet-stand-418992204.html"
-    },
-    {
       "id": "b4147a99a682ee39",
       "store": "Jumia",
       "title": "Full Touch Screen Smart Bluetooth Call Smartwatch - For Android and iOS - Black",
@@ -309,6 +281,34 @@
       "ends_at": null,
       "first_seen": "2026-12-16T21:12:00+00:00",
       "link": "https://www.jumia.com.ng/generic-quality-head-warmer-beaniehat-black-376222960.html"
+    },
+    {
+      "id": "a182b734c9b14176",
+      "store": "Jumia",
+      "title": "2NLF 5G Wifi Security Cameras With LED Alarm 1080p Black",
+      "category": "Electronics",
+      "price": 10999,
+      "old_price": 57600,
+      "discount_percent": 80,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/57/9163213/1.jpg?0315",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-28T07:58:28+00:00",
+      "link": "https://www.jumia.com.ng/2nlf-5g-wifi-security-cameras-with-led-alarm-1080p-black-312361975.html"
+    },
+    {
+      "id": "9f209e8674dc362c",
+      "store": "Jumia",
+      "title": "Glasses for Men Blue Light Blocking Computer Glasses Black Frame Anti Blue Ray for Phone and Laptop",
+      "category": "Phones",
+      "price": 1651,
+      "old_price": 8640,
+      "discount_percent": 80,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/46/3205914/1.jpg?6416",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/fashion-glasses-for-men-blue-light-blocking-computer-glasses-black-frame-anti-blue-ray-for-phone-and-laptop-419502364.html"
     },
     {
       "id": "9e6f812d4437ae09",
@@ -395,6 +395,20 @@
       "link": "https://www.jumia.com.ng/xy-120w-3-port-gan-wall-charger-super-fast-charging-adapter-with-1-usb-a-2-type-c-ports-for-phones-power-banks-tablets-usb-devicesuk-plug-419557134.html"
     },
     {
+      "id": "8fb29c3cdcbedfe5",
+      "store": "Jumia",
+      "title": "Winwolf K20 TWS Wireless Bluetooth 5.3 Earphones In-Ear Headphones With LED Power Display HiFi Stereo Bass Low Latency Gaming Headset-Pink",
+      "category": "Phones",
+      "price": 2743,
+      "old_price": 12946,
+      "discount_percent": 78,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/70/0663914/1.jpg?1485",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/winwolf-k20-tws-wireless-bluetooth-5.3-earphones-in-ear-headphones-with-led-power-display-hifi-stereo-bass-low-latency-gaming-headset-pink-419366007.html"
+    },
+    {
       "id": "ef3a9bf2d78a4342",
       "store": "Jumia",
       "title": "LM Loud‑Voice Large LCD Screen Automatic BP Measuring Device, USB Powered, with Dust Bag‑ Orange",
@@ -451,6 +465,20 @@
       "link": "https://www.jumia.com.ng/tilecc-0.5mm-derma-roller-professional-micro-needle-skin-care-roller-for-face-body-hair-growth-and-scalp-treatment-419109097.html"
     },
     {
+      "id": "e57fb92060006678",
+      "store": "Jumia",
+      "title": "Banagat Men Khaki Cargo Shorts Elastic Waist Multi Pocket Relaxed Fit Knee Length Casual Outdoor Work Shorts For Men",
+      "category": "Other",
+      "price": 7900,
+      "old_price": 36500,
+      "discount_percent": 78,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/06/2670024/1.jpg?9453",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/banagat-men-khaki-cargo-shorts-elastic-waist-multi-pocket-relaxed-fit-knee-length-casual-outdoor-work-shorts-for-men-420076260.html"
+    },
+    {
       "id": "ec5d269fea43c587",
       "store": "Jumia",
       "title": "Seamergo Seamergo Waterproof Reusable Food Storage Handbag for Office School Picnic Outdoor-Grey",
@@ -465,6 +493,20 @@
       "link": "https://www.jumia.com.ng/seamergo-seamergo-waterproof-reusable-food-storage-handbag-for-office-school-picnic-outdoor-grey-419452556.html"
     },
     {
+      "id": "d627d729128a6ed9",
+      "store": "Jumia",
+      "title": "Sunglasses for Men Big Frame Polarized UV Protection Black Metal Shades for Driving and Outdoor",
+      "category": "Other",
+      "price": 1560,
+      "old_price": 7000,
+      "discount_percent": 77,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/65/5635914/1.jpg?6438",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/fashion-sunglasses-for-men-big-frame-polarized-uv-protection-black-metal-shades-for-driving-and-outdoor-419536556.html"
+    },
+    {
       "id": "62fe433c3aa7087a",
       "store": "Jumia",
       "title": "QCWOLVES 9/12/15W Rechargeable LED Light Bulb, Energy Saving Bulb, Portable Emergency Light Bulb for Power Outage, Camping, Hurricane, Indoor & Outdoor Use",
@@ -477,6 +519,20 @@
       "ends_at": null,
       "first_seen": "2026-10-29T21:00:24+00:00",
       "link": "https://www.jumia.com.ng/qcwolves-91215w-rechargeable-led-light-bulb-energy-saving-bulb-portable-emergency-light-bulb-for-power-outage-camping-hurricane-indoor-outdoor-use-419690445.html"
+    },
+    {
+      "id": "9e8f3478ea204aa5",
+      "store": "Jumia",
+      "title": "LONTOR Portable Wireless Bluetooth Speaker Subwoofer Water Proof",
+      "category": "Electronics",
+      "price": 17000,
+      "old_price": 75000,
+      "discount_percent": 77,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/38/6513514/1.jpg?6719",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-11T21:14:02+00:00",
+      "link": "https://www.jumia.com.ng/portable-wireless-bluetooth-speaker-subwoofer-water-proof-lontor-mpg11433500.html"
     },
     {
       "id": "f1304d4b07ccc617",
@@ -591,6 +647,20 @@
       "link": "https://www.jumia.com.ng/solar-powered-dual-lens-ptz-cctv-camera-v380-generic-mpg11950684.html"
     },
     {
+      "id": "6a381dccc6d5edb0",
+      "store": "Jumia",
+      "title": "JEAN New Business Men's Jeans Casual Straight Stretch Fashion Classic Blue Black Work Denim Trousers Male Brand Clothing",
+      "category": "Fashion",
+      "price": 6900,
+      "old_price": 28800,
+      "discount_percent": 76,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/93/6501914/1.jpg?9410",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-02T20:59:46+00:00",
+      "link": "https://www.jumia.com.ng/fashion-jean-new-business-mens-jeans-casual-straight-stretch-fashion-classic-blue-black-work-denim-trousers-male-brand-clothing-419105639.html"
+    },
+    {
       "id": "cc4f71ea7bd24f52",
       "store": "Jumia",
       "title": "Original Solar Powered Dual Lens PTZ CCTV Camera V380",
@@ -603,6 +673,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:26+00:00",
       "link": "https://www.jumia.com.ng/generic-original-solar-powered-dual-lens-ptz-cctv-camera-v380-418635881.html"
+    },
+    {
+      "id": "148d83befa2c94ac",
+      "store": "Jumia",
+      "title": "Retro Black Walnut Wood Grain Plastic Tray, Oval Non-Slip Serving Tray, Minimalist Guest Tray, Non-Food-Contact, Decorative Non-Slip Storage Tray, Lightweight And Portable, Waterproof And Stain-Resistant, Easy to Clean, Reusable",
+      "category": "Other",
+      "price": 2799,
+      "old_price": 11362,
+      "discount_percent": 75,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/40/3529914/1.jpg?6422",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-retro-black-walnut-wood-grain-plastic-tray-oval-non-slip-serving-tray-minimalist-guest-tray-non-food-contact-decorative-non-slip-storage-tray-lightweight-and-portable-waterproof-and-stain-resistant-easy-to-clean-reusable-419925304.html"
     },
     {
       "id": "44d563f191e7fe0f",
@@ -631,6 +715,34 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:46+00:00",
       "link": "https://www.jumia.com.ng/kingnote-2.09inch-t900u-smartwatch-native-storm-waterproof-black-401860133.html"
+    },
+    {
+      "id": "2591d92a508b9a4c",
+      "store": "Jumia",
+      "title": "Banagat Men 2Pcs Grid Checkered Drawstring Pants, Black ,Dark Grey Casual Elastic Waist Trousers Value Pack",
+      "category": "Other",
+      "price": 13969,
+      "old_price": 56000,
+      "discount_percent": 75,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/47/0481024/1.jpg?2222",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/banagat-men-2pcs-grid-checkered-drawstring-pants-black-dark-grey-casual-elastic-waist-trousers-value-pack-420184074.html"
+    },
+    {
+      "id": "1871fe048234fa4b",
+      "store": "Jumia",
+      "title": "EiFESS Shag Area Rug 4'x6' Tie-Dyed Living Room Rug Dark Grey",
+      "category": "Home & Kitchen",
+      "price": 18493,
+      "old_price": 74038,
+      "discount_percent": 75,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/92/5398404/1.jpg?4440",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:34+00:00",
+      "link": "https://www.jumia.com.ng/eifess-shag-area-rug-4x6-tie-dyed-living-room-rug-dark-grey-404893529.html"
     },
     {
       "id": "c92111dda3937381",
@@ -687,6 +799,20 @@
       "ends_at": null,
       "first_seen": "2026-11-26T00:30:23+00:00",
       "link": "https://www.jumia.com.ng/generic-handheld-screwdriver-tool-set-with-assorted-bits-maintenance-tools-for-mobile-phones-laptops-and-daily-electronic-equipment-420053937.html"
+    },
+    {
+      "id": "8f4cee89ce18faf2",
+      "store": "Jumia",
+      "title": "HomeCove Heavy Duty Lemon Squeezer – Stainless Steel Hand Juicer Citrus Squeezer for Lime, Orange & Lemon – Manual Citrus Juicer Kitchen Tool",
+      "category": "Home & Kitchen",
+      "price": 1888,
+      "old_price": 7350,
+      "discount_percent": 74,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/43/7315914/1.jpg?5388",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:34+00:00",
+      "link": "https://www.jumia.com.ng/homecove-heavy-duty-lemon-squeezer-stainless-steel-hand-juicer-citrus-squeezer-for-lime-orange-lemon-manual-citrus-juicer-kitchen-tool-419513734.html"
     },
     {
       "id": "1b8dabc2e5bccc62",
@@ -773,18 +899,18 @@
       "link": "https://www.jumia.com.ng/qcwolves-rechargeable-touch-light-bulb-emergency-lamp-with-hanging-hook-dimmable-3-modes-for-home-outdoor-419691172.html"
     },
     {
-      "id": "b4918b006e6a9d8f",
+      "id": "b4be06abd5d2b2c5",
       "store": "Jumia",
-      "title": "T900 Ultra 2 Smart Watch, 2.09-inch display, IP68",
-      "category": "Phones",
-      "price": 4640,
-      "old_price": 17280,
+      "title": "AKT LED Flood Light with Remote Control, Mains Powered Bright Outdoor Lamp for Yard and Farm",
+      "category": "Home & Kitchen",
+      "price": 64775,
+      "old_price": 240000,
       "discount_percent": 73,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/52/8290914/1.jpg?6041",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/65/1635024/1.jpg?2841",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-12-19T23:09:03+00:00",
-      "link": "https://www.jumia.com.ng/generic-t900-ultra-2-smart-watch-2.09-inch-display-ip68-419092825.html"
+      "first_seen": "2026-12-16T21:11:39+00:00",
+      "link": "https://www.jumia.com.ng/akt-led-flood-light-with-remote-control-mains-powered-bright-outdoor-lamp-for-yard-and-farm-420536156.html"
     },
     {
       "id": "c4f6d48f6e2003f6",
@@ -913,6 +1039,20 @@
       "link": "https://www.jumia.com.ng/fashion-womens-4-in-1-bags-set-handbags-shoulder-bags-tote-bags-purse-black-bag-set-for-woman-soft-pu-large-capacity-for-every-occasion-419104704.html"
     },
     {
+      "id": "349db38bcc9aaa54",
+      "store": "Jumia",
+      "title": "HENIN  PF20000 Ultra Slim 20000mAh Power Bank 4 Built Cables Dual USB LED Digital Display-Black",
+      "category": "Phones",
+      "price": 8465,
+      "old_price": 28800,
+      "discount_percent": 70,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/47/5871024/1.jpg?2371",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-17T18:52:59+00:00",
+      "link": "https://www.jumia.com.ng/henin-pf20000-ultra-slim-20000mah-power-bank-4-built-cables-dual-usb-led-digital-display-black-420178574.html"
+    },
+    {
       "id": "0a9298dc8892e228",
       "store": "Jumia",
       "title": "QCWOLVES 18 Inch Standing Fan, Pedestal Fan with 4 Speeds, Wide-Angled Oscillation, Remote Control, Powerful Airflow, Adjustable Height, Floor Fan for Bedroom, Black",
@@ -927,20 +1067,6 @@
       "link": "https://www.jumia.com.ng/qcwolves-18-inch-standing-fan-pedestal-fan-with-4-speeds-wide-angled-oscillation-remote-control-powerful-airflow-adjustable-height-floor-fan-for-bedroom-black-419698696.html"
     },
     {
-      "id": "349db38bcc9aaa54",
-      "store": "Jumia",
-      "title": "HENIN  PF20000 Ultra Slim 20000mAh Power Bank 4 Built Cables Dual USB LED Digital Display-Black",
-      "category": "Phones",
-      "price": 8639,
-      "old_price": 28800,
-      "discount_percent": 70,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/47/5871024/1.jpg?2371",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-17T18:52:59+00:00",
-      "link": "https://www.jumia.com.ng/henin-pf20000-ultra-slim-20000mah-power-bank-4-built-cables-dual-usb-led-digital-display-black-420178574.html"
-    },
-    {
       "id": "6fe65804c0658685",
       "store": "Jumia",
       "title": "Head Mounted Camera Holder With Adjustable Nylon Strap for Most Head Sizes,With REMOTE Mobile Phone POV Mount for Cycling, Fishing, Motorcycling and Other Outdoor Sports",
@@ -953,6 +1079,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:56+00:00",
       "link": "https://www.jumia.com.ng/generic-head-mounted-camera-holder-with-adjustable-nylon-strap-for-most-head-sizeswith-remote-mobile-phone-pov-mount-for-cycling-fishing-motorcycling-and-other-outdoor-sports-419322956.html"
+    },
+    {
+      "id": "1aa76b660b0e9121",
+      "store": "Jumia",
+      "title": "Givanas Big Boss Long Lasting Perfume For Men",
+      "category": "Beauty & Health",
+      "price": 4500,
+      "old_price": 15000,
+      "discount_percent": 70,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/07/2251012/1.jpg?0249",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:02:14+00:00",
+      "link": "https://www.jumia.com.ng/givanas-big-boss-long-lasting-perfume-for-men-210152270.html"
     },
     {
       "id": "cdb5eeee29ae4b96",
@@ -983,18 +1123,32 @@
       "link": "https://www.jumia.com.ng/yxahee-shoe-rack-stackable-assembly-shoe-clothes-organizer-5-layers-418952577.html"
     },
     {
-      "id": "995b6b32dc658cb8",
+      "id": "ab144e5fbe34f792",
       "store": "Jumia",
-      "title": "7 In 1 3USB 3PD  66w Fast Charger Power Socket White",
-      "category": "Other",
-      "price": 5200,
-      "old_price": 17160,
+      "title": "XY 150W GaN Fast Charger 6-Port USB Charging Station, 3 USB-C & 3 USB-A Ports, Super Fast Charging Adapter for Smartphones, Tablets, Power Banks and Other Electronic Devices",
+      "category": "Phones",
+      "price": 3500,
+      "old_price": 11520,
       "discount_percent": 69,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/81/2971914/1.jpg?1492",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/97/8590914/1.jpg?2844",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-12-26T20:10:43+00:00",
-      "link": "https://www.jumia.com.ng/generic-7-in-1-3usb-3pd-66w-fast-charger-power-socket-white-419179218.html"
+      "first_seen": "2026-12-09T01:55:10+00:00",
+      "link": "https://www.jumia.com.ng/xy-150w-gan-fast-charger-6-port-usb-charging-station-3-usb-c-3-usb-a-ports-super-fast-charging-adapter-for-smartphones-tablets-power-banks-and-other-electronic-devices-419095879.html"
+    },
+    {
+      "id": "443671a13ea8c9b4",
+      "store": "Jumia",
+      "title": "AKT LED Oval Yard Light 18W 24W 110lm/W High Lumen 9000-9600K Daylight Outdoor Lighting, 220-240V Plastic Garden Lamp for Home Entrance, Veranda",
+      "category": "Home & Kitchen",
+      "price": 4456,
+      "old_price": 14615,
+      "discount_percent": 69,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/52/7135024/1.jpg?6637",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-led-oval-yard-light-18w-24w-110lmw-high-lumen-9000-9600k-daylight-outdoor-lighting-220-240v-plastic-garden-lamp-for-home-entrance-veranda-420531725.html"
     },
     {
       "id": "b42677ccd0ecec31",
@@ -1067,6 +1221,20 @@
       "link": "https://www.jumia.com.ng/golden-diamond-water-heater-20-litres-for-home-kitchen-and-bathroom-370887078.html"
     },
     {
+      "id": "66789ec11d5aece6",
+      "store": "Jumia",
+      "title": "V380 9MP TRIPLE LENS PTZ SOLAR CAMERA",
+      "category": "Electronics",
+      "price": 57599,
+      "old_price": 185000,
+      "discount_percent": 68,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/48/2747814/1.jpg?2787",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-13T16:30:32+00:00",
+      "link": "https://www.jumia.com.ng/generic-v380-9mp-triple-lens-ptz-solar-camera-418747284.html"
+    },
+    {
       "id": "9724c8d7211a249d",
       "store": "Jumia",
       "title": "LVYMB Men's Professional Football Boots - High-Top Soccer Cleats - Lightweight Anti-Slip Training Shoes - Neon Orange",
@@ -1081,6 +1249,34 @@
       "link": "https://www.jumia.com.ng/lvymb-mens-professional-football-boots-high-top-soccer-cleats-lightweight-anti-slip-training-shoes-neon-orange-418929181.html"
     },
     {
+      "id": "9a86151a0847baf3",
+      "store": "Jumia",
+      "title": "Bluetooth speaker, portable card-inserting wireless subwoofer, large speaker for outdoor use",
+      "category": "Electronics",
+      "price": 36750,
+      "old_price": 117600,
+      "discount_percent": 68,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/27/4943914/1.jpg?1593",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:26+00:00",
+      "link": "https://www.jumia.com.ng/generic-bluetooth-speaker-portable-card-inserting-wireless-subwoofer-large-speaker-for-outdoor-use-419349472.html"
+    },
+    {
+      "id": "9329ddee528a2b03",
+      "store": "Jumia",
+      "title": "2026 Magnetic Cell Phone Cooler with Clip, RGB Phone Cooling Fan, Enfriador para Celular, Portable Lightweight Three-Speed Cellphone Radiator Fan for Mobile Gaming, Live Streaming",
+      "category": "Phones",
+      "price": 8942,
+      "old_price": 28310,
+      "discount_percent": 68,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/28/0901914/1.jpg?6358",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-2026-magnetic-cell-phone-cooler-with-clip-rgb-phone-cooling-fan-enfriador-para-celular-portable-lightweight-three-speed-cellphone-radiator-fan-for-mobile-gaming-live-streaming-419109082.html"
+    },
+    {
       "id": "64cebacef0ed0c66",
       "store": "Jumia",
       "title": "2 in 1 Two-piece parent-child set, ice silk tie-dyed men;s sportswear set, a refreshing and trendy summer fashion set, light gray loose short-sleeved two-piece set",
@@ -1093,6 +1289,20 @@
       "ends_at": null,
       "first_seen": "2026-11-26T13:59:45+00:00",
       "link": "https://www.jumia.com.ng/fashion-2-in-1-two-piece-parent-child-set-ice-silk-tie-dyed-mens-sportswear-set-a-refreshing-and-trendy-summer-fashion-set-light-gray-loose-short-sleeved-two-piece-set-419376786.html"
+    },
+    {
+      "id": "9de47c8818000064",
+      "store": "Jumia",
+      "title": "BEAUT4 3-Piece Bath Scrubbing Set - Exfoliating Back Scrubber, Mitt & Sponge Kit-pink",
+      "category": "Other",
+      "price": 2352,
+      "old_price": 7350,
+      "discount_percent": 68,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/23/0915914/1.jpg?0061",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/beaut4-3-piece-bath-scrubbing-set-exfoliating-back-scrubber-mitt-sponge-kit-pink-419519032.html"
     },
     {
       "id": "2125b8121e9870b9",
@@ -1165,6 +1375,20 @@
       "link": "https://www.jumia.com.ng/hiena-nose-ear-eyebrow-trimmer-for-men-women-waterproof-digital-display-usb-rechargeable-portable-travel-facial-grooming-tool-419438435.html"
     },
     {
+      "id": "60d0806f7d4e2525",
+      "store": "Jumia",
+      "title": "M90 TWS Earbuds – BT5.3, Gaming Bass & Sport Fit, For All Phones",
+      "category": "Electronics",
+      "price": 3999,
+      "old_price": 12240,
+      "discount_percent": 67,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/56/2402214/1.jpg?8264",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-17T23:33:13+00:00",
+      "link": "https://www.jumia.com.ng/generic-m90-tws-earbuds-bt5.3-gaming-bass-sport-fit-for-all-phones-412204265.html"
+    },
+    {
       "id": "f5b148dea432ec33",
       "store": "Jumia",
       "title": "Golden Diamond Whole House Tank Instant Automatic Electric Hot Water Heater",
@@ -1177,20 +1401,6 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
       "link": "https://www.jumia.com.ng/golden-diamond-whole-house-tank-instant-automatic-electric-hot-water-heater-419148033.html"
-    },
-    {
-      "id": "1e6a090b9db7f6e5",
-      "store": "Jumia",
-      "title": "Fashion Ella 31-in-1 Magnetic Screwdriver Set for Electronics, Laptop & Phone Repair",
-      "category": "Phones",
-      "price": 1756,
-      "old_price": 5328,
-      "discount_percent": 67,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/44/6432024/1.jpg?7687",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/fashion-ella-31-in-1-magnetic-screwdriver-set-for-electronics-laptop-phone-repair-420234644.html"
     },
     {
       "id": "62b52b570f88864d",
@@ -1291,6 +1501,20 @@
       "link": "https://www.jumia.com.ng/generic-ice-sleeve-compression-arm-sleeve-unisex-black-413924751.html"
     },
     {
+      "id": "7385490bdd5ce679",
+      "store": "Jumia",
+      "title": "1PC Adjustable Knee Support Knee C-ompression Sleeve Brace",
+      "category": "Other",
+      "price": 2995,
+      "old_price": 9000,
+      "discount_percent": 66,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/62/7632362/1.jpg?6895",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-1pc-adjustable-knee-support-knee-c-ompression-sleeve-brace-263236726.html"
+    },
+    {
       "id": "3a344ed514934e47",
       "store": "Jumia",
       "title": "3 Lens Double CCTV Camera + Solar Street Light + Free Pole",
@@ -1347,6 +1571,20 @@
       "link": "https://www.jumia.com.ng/fashion-embroidered-baseball-cap-outdoor-sports-and-leisure-sun-hat-letter-sun-protection-running-duckbill-cap-417477031.html"
     },
     {
+      "id": "08647a54435c865d",
+      "store": "Jumia",
+      "title": "Men's Polished Rectangular Pendant Stainless Steel Necklace",
+      "category": "Fashion",
+      "price": 1960,
+      "old_price": 5760,
+      "discount_percent": 65,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/32/5258814/1.jpg?5076",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-26T13:59:45+00:00",
+      "link": "https://www.jumia.com.ng/fashion-mens-polished-rectangular-pendant-stainless-steel-necklace-418852523.html"
+    },
+    {
       "id": "8a9607e0aad68b86",
       "store": "Jumia",
       "title": "Philly Handheld Fan Mini Portable USB Rechargeable",
@@ -1387,6 +1625,20 @@
       "ends_at": null,
       "first_seen": "2026-10-29T01:18:12+00:00",
       "link": "https://www.jumia.com.ng/ultra-66w-50000max40000mah-power-bank-66w-super-output-100-screen-led-light-8-usb-ports-battery-type-c-mk-mpg12101589.html"
+    },
+    {
+      "id": "9ec26a3c3ece6a12",
+      "store": "Jumia",
+      "title": "Men's Compression Shirt for Body Shaper Slimming Vest Tight Tummy Underwear Tank Top",
+      "category": "Fashion",
+      "price": 10455,
+      "old_price": 29952,
+      "discount_percent": 65,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/80/8316414/1.jpg?4302",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/fashion-mens-compression-shirt-for-body-shaper-slimming-vest-tight-tummy-underwear-tank-top-414613808.html"
     },
     {
       "id": "5e39f867d7201595",
@@ -1515,6 +1767,20 @@
       "link": "https://www.jumia.com.ng/generic-sunset-lamp-with-remote-usb-powered-360-rotating-projector-16-colors-energy-saving-mood-light-for-african-bedroompartyphotography-418954626.html"
     },
     {
+      "id": "35cec92ec7a0d3b0",
+      "store": "Jumia",
+      "title": "Solar Devil Eye LED Car Light,Type-C Rechargeable Animated Devil Eye Lamp,Waterproof Suction Cup Decorative Light for Car Front Rear Window",
+      "category": "Other",
+      "price": 6200,
+      "old_price": 17280,
+      "discount_percent": 64,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/08/5006914/1.jpg?8907",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-solar-devil-eye-led-car-lighttype-c-rechargeable-animated-devil-eye-lampwaterproof-suction-cup-decorative-light-for-car-front-rear-window-419600580.html"
+    },
+    {
       "id": "67a6901a24069095",
       "store": "Jumia",
       "title": "Zealot S32 Wireless Speaker Blackz",
@@ -1613,6 +1879,20 @@
       "link": "https://www.jumia.com.ng/generic-4-tier-file-holder-tray-magazine-rack-desk-metal-iron-mesh-document-organizer-418686312.html"
     },
     {
+      "id": "7f3ec82749dad0d4",
+      "store": "Jumia",
+      "title": "AKT Portable Rechargeable LED Emergency Tube Light, High Lumen Battery Operated Lamp, Emergency Backup Light for Power Failure, Camping, Fishing, Workshop, Garage & Construction Site",
+      "category": "Home & Kitchen",
+      "price": 6500,
+      "old_price": 17692,
+      "discount_percent": 63,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/56/1115024/1.jpg?9889",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-portable-rechargeable-led-emergency-tube-light-high-lumen-battery-operated-lamp-emergency-backup-light-for-power-failure-camping-fishing-workshop-garage-construction-site-420511165.html"
+    },
+    {
       "id": "7e2aa41a63578752",
       "store": "Jumia",
       "title": "Itel Water Proof Native Storm Smart Watch - Black",
@@ -1655,18 +1935,18 @@
       "link": "https://www.jumia.com.ng/generic-electric-usb-rechargeable-lighter-for-gas-cooker-stoves-418844359.html"
     },
     {
-      "id": "2da90ba70908cbde",
+      "id": "8363e3413daff177",
       "store": "Jumia",
-      "title": "UNIWA 22PCS Car Cleaning Kit, Car Detailing Kit for Interior & Exterior, Auto Detailing Brush Set with Microfiber Towels, Wash Mitt, Wheel Brushes, Sponges & Silicone Water Squeegee, Car Wash Accessories",
-      "category": "Home & Kitchen",
-      "price": 14990,
-      "old_price": 40320,
+      "title": "extension with usb USB charging hub 6 USB 6 PD Ports Long Cable Multi Device Charger For Simultaneous Phone Tablet Home Shop Charging",
+      "category": "Phones",
+      "price": 6413,
+      "old_price": 17280,
       "discount_percent": 62,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/77/9431024/1.jpg?8704",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/82/7239914/1.jpg?0231",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/uniwa-22pcs-car-cleaning-kit-car-detailing-kit-for-interior-exterior-auto-detailing-brush-set-with-microfiber-towels-wash-mitt-wheel-brushes-sponges-silicone-water-squeegee-car-wash-accessories-420134977.html"
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-extension-with-usb-usb-charging-hub-6-usb-6-pd-ports-long-cable-multi-device-charger-for-simultaneous-phone-tablet-home-shop-charging-419932728.html"
     },
     {
       "id": "e10cc31fd1b07a7a",
@@ -1681,20 +1961,6 @@
       "ends_at": null,
       "first_seen": "2026-10-19T13:03:54+00:00",
       "link": "https://www.jumia.com.ng/generic-60w-5in1-multi-functional-fast-charging-cable-box-364763144.html"
-    },
-    {
-      "id": "127fde8918b483a7",
-      "store": "Jumia",
-      "title": "Water Quality Tester",
-      "category": "Other",
-      "price": 3248,
-      "old_price": 8640,
-      "discount_percent": 62,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/94/4512024/1.jpg?7928",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/generic-water-quality-tester-420215449.html"
     },
     {
       "id": "13df76305f26782a",
@@ -1753,6 +2019,20 @@
       "link": "https://www.jumia.com.ng/generic-wireless-bluetooth-earphone-hook-ear-hifi-stereo-sound-headset-smart-touch-sports-headphones-407465255.html"
     },
     {
+      "id": "fbc7cd84d423f520",
+      "store": "Jumia",
+      "title": "16PCS Strong Traceless Hooks Self-adhesive Hooks",
+      "category": "Other",
+      "price": 2718,
+      "old_price": 7200,
+      "discount_percent": 62,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/95/5446814/1.jpg?5891",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-19T13:03:58+00:00",
+      "link": "https://www.jumia.com.ng/generic-16pcs-strong-traceless-hooks-self-adhesive-hooks-418644559.html"
+    },
+    {
       "id": "90b78f27faecf408",
       "store": "Jumia",
       "title": "10 Sweat Pads Invisible Armpit Sweat Antiperspirant Pad",
@@ -1781,18 +2061,18 @@
       "link": "https://www.jumia.com.ng/galuin-mens-sneakers-lace-up-skate-mens-shoes-comfortable-retro-fashion-casual-sneakers-325534485.html"
     },
     {
-      "id": "fa23fcd87b4a3c55",
+      "id": "1516c15d722c1424",
       "store": "Jumia",
-      "title": "Rechargeable Motion Sensor Night Light Warm Light USB Magnetic Wall Lamp For Bedroom Cabinet Staircase",
-      "category": "Home & Kitchen",
-      "price": 3030,
-      "old_price": 7920,
+      "title": "Selfie Stick Tripod with Bluetooth Remote, Extendable Phone Tripod Stand, 360° Rotation Phone Holder, Portable Selfie Stick for iPhone Android, 700mm Max Length, Travel Vlogging Live Streaming Selfie Tool",
+      "category": "Phones",
+      "price": 3101,
+      "old_price": 8122,
       "discount_percent": 61,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/43/6925914/1.jpg?5061",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/73/7120914/1.jpg?6261",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-10-12T00:46:06+00:00",
-      "link": "https://www.jumia.com.ng/generic-rechargeable-motion-sensor-night-light-warm-light-usb-magnetic-wall-lamp-for-bedroom-cabinet-staircase-419529634.html"
+      "first_seen": "2026-11-25T14:31:56+00:00",
+      "link": "https://www.jumia.com.ng/generic-selfie-stick-tripod-with-bluetooth-remote-extendable-phone-tripod-stand-360-rotation-phone-holder-portable-selfie-stick-for-iphone-android-700mm-max-length-travel-vlogging-live-streaming-selfie-tool-419021737.html"
     },
     {
       "id": "05d0e1b8cbac50db",
@@ -1837,6 +2117,20 @@
       "link": "https://www.jumia.com.ng/touphy-hair-clipperrechargeable-hair-trimmershaving-machine-337905982.html"
     },
     {
+      "id": "fa23fcd87b4a3c55",
+      "store": "Jumia",
+      "title": "Rechargeable Motion Sensor Night Light Warm Light USB Magnetic Wall Lamp For Bedroom Cabinet Staircase",
+      "category": "Home & Kitchen",
+      "price": 3094,
+      "old_price": 7920,
+      "discount_percent": 60,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/43/6925914/1.jpg?5061",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-12T00:46:06+00:00",
+      "link": "https://www.jumia.com.ng/generic-rechargeable-motion-sensor-night-light-warm-light-usb-magnetic-wall-lamp-for-bedroom-cabinet-staircase-419529634.html"
+    },
+    {
       "id": "ee7eb9c006b64737",
       "store": "Jumia",
       "title": "EAGEAT Montre Bluetooth Two-in-one T55",
@@ -1851,20 +2145,6 @@
       "link": "https://www.jumia.com.ng/eageat-montre-bluetooth-two-in-one-t55-229087608.html"
     },
     {
-      "id": "553a9ebd3d306bf3",
-      "store": "Jumia",
-      "title": "50pcs 16 In 1 Water Quality Test - PH Test Strips",
-      "category": "Other",
-      "price": 11270,
-      "old_price": 28800,
-      "discount_percent": 60,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/45/0332914/1.jpg?4897",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/50pcs-16-in-1-water-quality-test-ph-test-strips-generic-mpg12101484.html"
-    },
-    {
       "id": "6f07e98cc8bd5fd9",
       "store": "Jumia",
       "title": "Smart glasses, high-definition pixel camera, Ai translation, artificial intelligence recording, taking photos, Bluetooth glasses",
@@ -1877,20 +2157,6 @@
       "ends_at": null,
       "first_seen": "2026-12-26T20:11:04+00:00",
       "link": "https://www.jumia.com.ng/generic-smart-glasses-high-definition-pixel-camera-ai-translation-artificial-intelligence-recording-taking-photos-bluetooth-glasses-419125355.html"
-    },
-    {
-      "id": "eeceffca54ea6127",
-      "store": "Jumia",
-      "title": "100PCS Air Fryer Paper Liners Disposable Round Parchment Bowl Oil Proof Non Stick Baking Paper for Air Fryer Oven Steamer",
-      "category": "Home & Kitchen",
-      "price": 6790,
-      "old_price": 17280,
-      "discount_percent": 60,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/25/2425914/1.jpg?4392",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-19T23:09:24+00:00",
-      "link": "https://www.jumia.com.ng/generic-100pcs-air-fryer-paper-liners-disposable-round-parchment-bowl-oil-proof-non-stick-baking-paper-for-air-fryer-oven-steamer-419524252.html"
     },
     {
       "id": "9e87ecacb94ea43b",
@@ -1963,6 +2229,34 @@
       "link": "https://www.jumia.com.ng/henin-h3-triple-sim-2g-feature-phone-1.77-display-1800mah-battery-fm-radio-torch-bluetooth-black-420178130.html"
     },
     {
+      "id": "e1492dfed4dec652",
+      "store": "Jumia",
+      "title": "Sleep Bluetooth Eye Mask, Smart Wireless Music Eye Mask",
+      "category": "Other",
+      "price": 10449,
+      "old_price": 26500,
+      "discount_percent": 60,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/28/9213914/1.jpg?8538",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-sleep-bluetooth-eye-mask-smart-wireless-music-eye-mask-419312982.html"
+    },
+    {
+      "id": "052d59a45cacfdd2",
+      "store": "Jumia",
+      "title": "addigoes 8.2-Inch Toothbrush Travel Case, Portable Toothbrush Holder & Dental Organizer for Travel, Camping, Business Trips and Bathroom, Green",
+      "category": "Home & Kitchen",
+      "price": 2722,
+      "old_price": 6883,
+      "discount_percent": 60,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/57/2115814/1.jpg?0640",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-12T00:46:04+00:00",
+      "link": "https://www.jumia.com.ng/addigoes-8.2-inch-toothbrush-travel-case-portable-toothbrush-holder-dental-organizer-for-travel-camping-business-trips-and-bathroom-green-418511275.html"
+    },
+    {
       "id": "7c21d7ec6de9c281",
       "store": "Jumia",
       "title": "2pcs Men Belt 130cm Luxury Belt Automatic Buckle Jeans Suit Belt",
@@ -1975,6 +2269,20 @@
       "ends_at": null,
       "first_seen": "2026-11-25T14:32:50+00:00",
       "link": "https://www.jumia.com.ng/fashion-2pcs-men-belt-130cm-luxury-belt-automatic-buckle-jeans-suit-belt-418977924.html"
+    },
+    {
+      "id": "733d56b23070c14c",
+      "store": "Jumia",
+      "title": "Neckband Bluetooth Earphones with Digital Display, Wireless Stereo Headphones with 500mAh Battery, Magnetic Earbuds for Music & Calls",
+      "category": "Phones",
+      "price": 5402,
+      "old_price": 13646,
+      "discount_percent": 60,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/91/8415914/1.jpg?5976",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-neckband-bluetooth-earphones-with-digital-display-wireless-stereo-headphones-with-500mah-battery-magnetic-earbuds-for-music-calls-419514819.html"
     },
     {
       "id": "02c1f115f6e1575f",
@@ -2033,6 +2341,34 @@
       "link": "https://www.jumia.com.ng/generic-steering-wheel-lock-car-seat-belt-lock-with-2-keysdouble-car-anti-theft-devicefits-most-vehicles-trucks-suv-419864361.html"
     },
     {
+      "id": "34fc256629c1cf11",
+      "store": "Jumia",
+      "title": "Silicone Scalp Massager & Shampoo Brush – Exfoliating Hair Scrubber for Deep Cleaning & Hair Growth – Soft Bristle Scalp Care",
+      "category": "Beauty & Health",
+      "price": 2000,
+      "old_price": 5000,
+      "discount_percent": 60,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/08/5101914/1.jpg?6401",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-silicone-scalp-massager-shampoo-brush-exfoliating-hair-scrubber-for-deep-cleaning-hair-growth-soft-bristle-scalp-care-419101580.html"
+    },
+    {
+      "id": "5bf78729ab296ba7",
+      "store": "Jumia",
+      "title": "Phone Cooler With Game Finger Sleeves",
+      "category": "Phones",
+      "price": 3999,
+      "old_price": 9995,
+      "discount_percent": 59,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/84/6432922/1.jpg?6279",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-13T06:53:38+00:00",
+      "link": "https://www.jumia.com.ng/generic-phone-cooler-with-game-finger-sleeves-229234648.html"
+    },
+    {
       "id": "0638aeea34d88610",
       "store": "Jumia",
       "title": "2.2'' Full Touch Screen Smart Watch - For Android & IOS",
@@ -2047,18 +2383,18 @@
       "link": "https://www.jumia.com.ng/fashion-2.2-full-touch-screen-smart-watch-for-android-ios-366709717.html"
     },
     {
-      "id": "e02a7e03f4d10887",
+      "id": "eeceffca54ea6127",
       "store": "Jumia",
-      "title": "5PCS Rat & Mouse Glue Trap Board Strong Adhesive With Built-In Bait Ready To Use Indoor Pest Control",
+      "title": "100PCS Air Fryer Paper Liners Disposable Round Parchment Bowl Oil Proof Non Stick Baking Paper for Air Fryer Oven Steamer",
       "category": "Home & Kitchen",
-      "price": 2890,
-      "old_price": 7200,
+      "price": 6933,
+      "old_price": 17280,
       "discount_percent": 59,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/53/2608914/1.jpg?5285",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/25/2425914/1.jpg?4392",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-11-26T00:30:23+00:00",
-      "link": "https://www.jumia.com.ng/generic-5pcs-rat-mouse-glue-trap-board-strong-adhesive-with-built-in-bait-ready-to-use-indoor-pest-control-419806235.html"
+      "first_seen": "2026-12-19T23:09:24+00:00",
+      "link": "https://www.jumia.com.ng/generic-100pcs-air-fryer-paper-liners-disposable-round-parchment-bowl-oil-proof-non-stick-baking-paper-for-air-fryer-oven-steamer-419524252.html"
     },
     {
       "id": "6a12b5c75e5f175f",
@@ -2257,6 +2593,20 @@
       "link": "https://www.jumia.com.ng/lp-lp-xy3s-2.1-channel-sound-bar-with-wooferwireless-home-theater-speakerbluetoothhdmiauxcoxusbledblack-419537051.html"
     },
     {
+      "id": "abdefa4b79b97325",
+      "store": "Jumia",
+      "title": "4 in 1 Swimming Swimming Cap Swimming Goggles Nose Clip Earplugs",
+      "category": "Other",
+      "price": 9600,
+      "old_price": 23250,
+      "discount_percent": 58,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/33/3019114/1.jpg?7308",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-4-in-1-swimming-swimming-cap-swimming-goggles-nose-clip-earplugs-411910333.html"
+    },
+    {
       "id": "8f4f5b9039dc9468",
       "store": "Jumia",
       "title": "Djack Big Bass Multi-Media Bluetooth Home Theater System with Remote Control- DJ 669",
@@ -2269,20 +2619,6 @@
       "ends_at": null,
       "first_seen": "2026-11-05T21:05:55+00:00",
       "link": "https://www.jumia.com.ng/djack-big-bass-multi-media-bluetooth-home-theater-system-with-remote-control-dj-669-420127114.html"
-    },
-    {
-      "id": "d56bc4a4cc78d9b5",
-      "store": "Jumia",
-      "title": "Women's Satin Nightdress with Heart & Love Print – Pink",
-      "category": "Fashion",
-      "price": 4176,
-      "old_price": 10080,
-      "discount_percent": 58,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/77/3124914/1.jpg?4379",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/fashion-womens-satin-nightdress-with-heart-love-print-pink-419421377.html"
     },
     {
       "id": "1df90681126dfbf9",
@@ -2355,6 +2691,20 @@
       "link": "https://www.jumia.com.ng/winwolf-mini-portable-bluetooth-speaker-wireless-tws-sound-box-with-rgb-led-light-5w-output-419768684.html"
     },
     {
+      "id": "14f92921c0d4d600",
+      "store": "Jumia",
+      "title": "6-Piece Non-Stick Kitchen Knife Set. High-quality stainless steel knives with marble coating, includes a peeler. Features ergonomic handles, complete home cooking knife set in a gift box.",
+      "category": "Other",
+      "price": 8949,
+      "old_price": 21558,
+      "discount_percent": 58,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/32/2323024/1.jpg?1738",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-6-piece-non-stick-kitchen-knife-set.-high-quality-stainless-steel-knives-with-marble-coating-includes-a-peeler.-features-ergonomic-handles-complete-home-cooking-knife-set-in-a-gift-box.-420323223.html"
+    },
+    {
       "id": "2f678fddb86deec8",
       "store": "Jumia",
       "title": "Dou-color Men's multi-color printed T-shirt business polos short sleeved shirt",
@@ -2367,6 +2717,20 @@
       "ends_at": null,
       "first_seen": "2026-11-28T16:57:49+00:00",
       "link": "https://www.jumia.com.ng/dou-color-mens-multi-color-printed-t-shirt-business-polos-short-sleeved-shirt-411311531.html"
+    },
+    {
+      "id": "c5552db1e30cfdf3",
+      "store": "Jumia",
+      "title": "DEBLVE Men's Watch Fashion Waterproof Sport Quartz Business Watch Wrist Watches-Gold",
+      "category": "Fashion",
+      "price": 7496,
+      "old_price": 18000,
+      "discount_percent": 58,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/82/3694814/1.jpg?0114",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/deblve-mens-watch-fashion-waterproof-sport-quartz-business-watch-wrist-watches-gold-418496328.html"
     },
     {
       "id": "34ac4fd35f8ecaef",
@@ -2425,18 +2789,18 @@
       "link": "https://www.jumia.com.ng/fashion-exquisite-snowflake-pearl-crystal-brooch-for-women-elegant-flower-pin-418865694.html"
     },
     {
-      "id": "cedbddd635ef99ce",
+      "id": "40b53843da789d87",
       "store": "Jumia",
-      "title": "HDMI to VGA Adapter with Audio Port, Uni-Directional 1080P Converter for PC & Projector",
+      "title": "6-Pack  Ankle Socks, 3 Pairs for Men & Women, Black/White/Ash",
       "category": "Other",
-      "price": 4296,
-      "old_price": 10159,
+      "price": 1756,
+      "old_price": 4176,
       "discount_percent": 57,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/36/7613914/1.jpg?8438",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/98/2732024/1.jpg?7857",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/generic-hdmi-to-vga-adapter-with-audio-port-uni-directional-1080p-converter-for-pc-projector-419316763.html"
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/fashion-6-pack-ankle-socks-3-pairs-for-men-women-blackwhiteash-420237289.html"
     },
     {
       "id": "d2c176b0f8b0444a",
@@ -2451,6 +2815,48 @@
       "ends_at": null,
       "first_seen": "2026-10-28T13:16:54+00:00",
       "link": "https://www.jumia.com.ng/lp-lp-xy6a-2.1-channel-sound-bar-with-woofer-speakers-for-homebluetoothusbauxledsdfm-419537056.html"
+    },
+    {
+      "id": "5066d1ef4d27b4b3",
+      "store": "Jumia",
+      "title": "AKT Battery Operated Emergency LED Bulb 18W & 36W E27, 9000-9600K Cool White, Rechargeable Emergency Lamp for Household, Porch, Shed, Camping, Power Failure Backup",
+      "category": "Home & Kitchen",
+      "price": 8031,
+      "old_price": 18923,
+      "discount_percent": 57,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/46/0625024/1.jpg?7341",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-battery-operated-emergency-led-bulb-18w-36w-e27-9000-9600k-cool-white-rechargeable-emergency-lamp-for-household-porch-shed-camping-power-failure-backup-420526064.html"
+    },
+    {
+      "id": "ff5ac11fde18b07f",
+      "store": "Jumia",
+      "title": "Vivo Y85 4GB RAM+64GB ROM 6.22\" Large Screen Dual Cameras Smartphone 4G 3260Mah-Black",
+      "category": "Phones",
+      "price": 57999,
+      "old_price": 136483,
+      "discount_percent": 57,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/87/7090904/1.jpg?8304",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:14+00:00",
+      "link": "https://www.jumia.com.ng/renewed-vivo-y85-4gb-ram64gb-rom-6.22-large-screen-dual-cameras-smartphone-4g-3260mah-black-409090778.html"
+    },
+    {
+      "id": "bbe9e22ce2210b69",
+      "store": "Jumia",
+      "title": "Gravolix 125mm Random Orbital Sander 350W 4000-12000rpm, Variable Speeds, with 5pcs Sandpaper & Detachable Dust Bag, Sanding for Woodworking, Refinish Furniture & Remove Varnish and Car Polishing",
+      "category": "Fashion",
+      "price": 26400,
+      "old_price": 62000,
+      "discount_percent": 57,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/02/3356914/1.jpg?6360",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/gravolix-125mm-random-orbital-sander-350w-4000-12000rpm-variable-speeds-with-5pcs-sandpaper-detachable-dust-bag-sanding-for-woodworking-refinish-furniture-remove-varnish-and-car-polishing-419653320.html"
     },
     {
       "id": "e060a11b01fbab16",
@@ -2635,20 +3041,6 @@
       "link": "https://www.jumia.com.ng/mktel-3310s-black-small-phonebutton-phone1.77-inch-dual-sim2500mah-big-batterytorch-lightfm-radio-gsm-mobile-phone-419490936.html"
     },
     {
-      "id": "bb57aaedd0972b58",
-      "store": "Jumia",
-      "title": "Large 30pcs 12-Inch Balloons With Free Ribbon",
-      "category": "Other",
-      "price": 3590,
-      "old_price": 8208,
-      "discount_percent": 56,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/96/0268814/1.jpg?7929",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/generic-large-30pcs-12-inch-balloons-with-free-ribbon-418862069.html"
-    },
-    {
       "id": "8407c7cf48d577fa",
       "store": "Jumia",
       "title": "Winwolf Wireless Earbuds Bluetooth Headphones – Digital Display Charging Case - Black",
@@ -2663,20 +3055,6 @@
       "link": "https://www.jumia.com.ng/winwolf-wireless-earbuds-bluetooth-headphones-digital-display-charging-case-black-419768696.html"
     },
     {
-      "id": "1c1e0c00a7b5c7ab",
-      "store": "Jumia",
-      "title": "OIPETLUCK Electric Lint Hair Ball Fuzz Remover – Rechargeable Fabric Shaver for Clothes, Sweaters & Blankets, Powerful Rotary Blade, Large Capacity Dust Box, USB Charging, Portable Lint Shaver (Green)",
-      "category": "Beauty & Health",
-      "price": 4697,
-      "old_price": 10714,
-      "discount_percent": 56,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/89/4657372/1.jpg?3211",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/oipetluck-electric-lint-hair-ball-fuzz-remover-rechargeable-fabric-shaver-for-clothes-sweaters-blankets-powerful-rotary-blade-large-capacity-dust-box-usb-charging-portable-lint-shaver-green-273756498.html"
-    },
-    {
       "id": "667dcbe07a53e6c3",
       "store": "Jumia",
       "title": "Basix Professional Wireless Lavalier Lapel Microphone for iPhone, Lapel Mic Plug and Play Wireless Mic Noise Reduction Mini Microphone for Video Recording Interview Podcast Vlog YouTube Tiktok",
@@ -2689,20 +3067,6 @@
       "ends_at": null,
       "first_seen": "2026-12-10T08:53:16+00:00",
       "link": "https://www.jumia.com.ng/basix-professional-wireless-lavalier-lapel-microphone-for-iphone-lapel-mic-plug-and-play-wireless-mic-noise-reduction-mini-microphone-for-video-recording-interview-podcast-vlog-youtube-tiktok-419670730.html"
-    },
-    {
-      "id": "baaea7164a9bccdb",
-      "store": "Jumia",
-      "title": "GALUIN Men's Casual Low Top Breathable Sneakers Male Sport Shoes -White/Black",
-      "category": "Fashion",
-      "price": 7600,
-      "old_price": 17280,
-      "discount_percent": 56,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/06/3670423/1.jpg?6418",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-23T19:06:19+00:00",
-      "link": "https://www.jumia.com.ng/galuin-mens-casual-low-top-breathable-sneakers-male-sport-shoes-whiteblack-324076360.html"
     },
     {
       "id": "da84c96184988443",
@@ -2899,6 +3263,34 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
       "link": "https://www.jumia.com.ng/mythco-4pcs-waterproof-solar-outdoor-led-light-290521012.html"
+    },
+    {
+      "id": "0c45c0d0b90e340e",
+      "store": "Jumia",
+      "title": "USB Bluetooth 5.3 Adapter for PC, Plug-and-Play Wireless Dongle for Headphones, Keyboard & Mouse",
+      "category": "Phones",
+      "price": 4081,
+      "old_price": 9073,
+      "discount_percent": 55,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/93/4713914/1.jpg?4629",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-usb-bluetooth-5.3-adapter-for-pc-plug-and-play-wireless-dongle-for-headphones-keyboard-mouse-419317439.html"
+    },
+    {
+      "id": "80dcd5b9f85e3663",
+      "store": "Jumia",
+      "title": "3PCS Luxury Wrist Watch for Men with Bracelet & Necklace, Gift for Men",
+      "category": "Fashion",
+      "price": 3292,
+      "old_price": 7315,
+      "discount_percent": 54,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/09/7333914/1.jpg?3254",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:12:25+00:00",
+      "link": "https://www.jumia.com.ng/fashion-3pcs-luxury-wrist-watch-for-men-with-bracelet-necklace-gift-for-men-419333790.html"
     },
     {
       "id": "6347fbd7ab7f0022",
@@ -3209,6 +3601,48 @@
       "link": "https://www.jumia.com.ng/wakeview-3pcs-mini-crystal-led-table-lamp-ag10-pre-installed-battery-warm-night-light-portable-decor-lamp-for-nigerian-bedroom-wedding-table-hotel-nepa-power-cut-emergency-lighting-419929812.html"
     },
     {
+      "id": "b06cd325215dd69c",
+      "store": "Jumia",
+      "title": "K9 Hot Selling Dual Wireless Lavalier Lapel Microphone for Android and iPhone",
+      "category": "Electronics",
+      "price": 6955,
+      "old_price": 15000,
+      "discount_percent": 53,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/42/8790024/1.jpg?4050",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-21T17:58:36+00:00",
+      "link": "https://www.jumia.com.ng/k9-hot-selling-dual-wireless-lavalier-lapel-microphone-for-android-and-iphone-420097824.html"
+    },
+    {
+      "id": "ae1fb701be0f8c67",
+      "store": "Jumia",
+      "title": "AKT LED Flood Light 300W/500W, IP65 Diecast Aluminum Outdoor Lamp for Yard, Warehouse and Stadium Lighting",
+      "category": "Home & Kitchen",
+      "price": 90625,
+      "old_price": 195000,
+      "discount_percent": 53,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/55/1635024/1.jpg?2376",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-09T17:59:45+00:00",
+      "link": "https://www.jumia.com.ng/akt-led-flood-light-300w500w-ip65-diecast-aluminum-outdoor-lamp-for-yard-warehouse-and-stadium-lighting-420536155.html"
+    },
+    {
+      "id": "6f4d7f5c8f95e219",
+      "store": "Jumia",
+      "title": "AKT Integrated Die-Cast LED Floodlight, Bright Cool White Outdoor Lighting for Home Yard, Farm, Parking Area, Factory, Billboard and Playground",
+      "category": "Home & Kitchen",
+      "price": 21463,
+      "old_price": 46154,
+      "discount_percent": 53,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/45/8135024/1.jpg?4917",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-integrated-die-cast-led-floodlight-bright-cool-white-outdoor-lighting-for-home-yard-farm-parking-area-factory-billboard-and-playground-420531854.html"
+    },
+    {
       "id": "4b8af53e146510be",
       "store": "Jumia",
       "title": "Philly 60000mAh 66W Super Fast Charging Outdoor Power Station - 4-in-1 Cables",
@@ -3265,6 +3699,20 @@
       "link": "https://www.jumia.com.ng/fashion-womens-quartz-watch-gold-luxury-women-ring-necklace-earring-rhinestone-fashion-wristwatch-casual-ladies-watches-jewelry-set-408450765.html"
     },
     {
+      "id": "83e6fa045270998c",
+      "store": "Jumia",
+      "title": "Teso 2-In-1 Men's Sport Quartz Watch with Cross Bracelet - Black",
+      "category": "Fashion",
+      "price": 6050,
+      "old_price": 12960,
+      "discount_percent": 53,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/70/3979814/1.jpg?0981",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/teso-2-in-1-mens-sport-quartz-watch-with-cross-bracelet-black-418979307.html"
+    },
+    {
       "id": "5e500b4833588f52",
       "store": "Jumia",
       "title": "CYFAZA Foldable Clothes Drying Rack, 1.5–2.4m Extendable Stainless Steel Double-Rod Laundry Drying Stand with 20 Clips",
@@ -3291,6 +3739,20 @@
       "ends_at": null,
       "first_seen": "2026-11-25T14:31:56+00:00",
       "link": "https://www.jumia.com.ng/generic-4-in-1-coiled-fast-charging-cable-65w-pd-27w-usb-a-usb-c-to-lightning-type-c-spring-data-cable-for-iphone-android-laptop-car-417545655.html"
+    },
+    {
+      "id": "f8ca5bf11a32e254",
+      "store": "Jumia",
+      "title": "Itel It2165 Wireless FM, Torchlight, 1000mAh Dual SIM Phone - Black NO CHARGER INCLUDED",
+      "category": "Phones",
+      "price": 9390,
+      "old_price": 20000,
+      "discount_percent": 53,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/47/1985914/1.jpg?3368",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-21T17:58:28+00:00",
+      "link": "https://www.jumia.com.ng/itel-it2165-wireless-fm-torchlight-1000mah-dual-sim-phone-black-no-charger-included-419589174.html"
     },
     {
       "id": "e428fe6853f06c18",
@@ -3342,7 +3804,7 @@
       "price": 26000,
       "old_price": 55000,
       "discount_percent": 52,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/43/1219972/1.jpg?0153",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/43/1219972/1.jpg?0153",
       "promo_code": null,
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
@@ -3433,6 +3895,20 @@
       "link": "https://www.jumia.com.ng/kitcha-16pcs-stainless-steel-cutlery-set-for-4-silver-flatware-with-knives-forks-spoons-teaspoons-419903098.html"
     },
     {
+      "id": "0dae70de990ee2cd",
+      "store": "Jumia",
+      "title": "ANENG M108 Smart Digital Multimeter Auto Range 4000 Counts NCV With Backlight Flashlight",
+      "category": "Other",
+      "price": 12357,
+      "old_price": 25920,
+      "discount_percent": 52,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/60/2158814/1.jpg?3606",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-aneng-m108-smart-digital-multimeter-auto-range-4000-counts-ncv-with-backlight-flashlight-418851206.html"
+    },
+    {
       "id": "c163e8d8883319ed",
       "store": "Jumia",
       "title": "ASHION Big Size 39-48 Men's Leather Low‑Top Casual Skate Sneakers, Lace‑Up Non‑Slip White Rubber Sole Lightweight Daily Walking Board Shoes",
@@ -3447,32 +3923,18 @@
       "link": "https://www.jumia.com.ng/ashion-big-size-39-48-mens-leather-lowtop-casual-skate-sneakers-laceup-nonslip-white-rubber-sole-lightweight-daily-walking-board-shoes-400917583.html"
     },
     {
-      "id": "74d66231486a50e9",
+      "id": "fbf9f2e50807f115",
       "store": "Jumia",
-      "title": "Ranvic 30000mAh Fast Charging PowerBank with LED Flashlight&Built-in 4 Cables 6-Device Fast Charge Perfect for Travel & Emergency Essential-BLACK",
-      "category": "Phones",
-      "price": 13807,
-      "old_price": 28800,
+      "title": "V380 Pro Solar Powered 4G WiFi Three Lens High Voltage Security CCTV Camera",
+      "category": "Electronics",
+      "price": 57588,
+      "old_price": 120000,
       "discount_percent": 52,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/51/6777814/1.jpg?6648",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/78/8270814/1.jpg?3766",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-12-04T01:12:11+00:00",
-      "link": "https://www.jumia.com.ng/generic-ranvic-30000mah-fast-charging-powerbank-with-led-flashlightbuilt-in-4-cables-6-device-fast-charge-perfect-for-travel-emergency-essential-black-418777615.html"
-    },
-    {
-      "id": "54ae56d1b412a7b1",
-      "store": "Jumia",
-      "title": "Metal Sketch Easel Painting Display Easel Stand Foldable Metal Canvas Stand Artist Easel Stand for Artist Art Supplies Stand",
-      "category": "Other",
-      "price": 13818,
-      "old_price": 28800,
-      "discount_percent": 52,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/09/1152914/1.jpg?1895",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/metal-sketch-easel-painting-display-easel-stand-foldable-metal-canvas-stand-artist-easel-stand-for-artist-art-supplies-stand-generic-mpg12101482.html"
+      "first_seen": "2026-10-21T20:52:07+00:00",
+      "link": "https://www.jumia.com.ng/v380-pro-solar-powered-4g-wifi-three-lens-high-voltage-security-cctv-camera-generic-mpg10981651.html"
     },
     {
       "id": "93da55a95c952bcc",
@@ -3559,20 +4021,6 @@
       "link": "https://www.jumia.com.ng/topfay-hair-clippers-for-men-professional-cordlesscorded-barber-clippers-for-hair-cutting-grooming-419037248.html"
     },
     {
-      "id": "a9d18623a58b6ce8",
-      "store": "Jumia",
-      "title": "Mi+ MIJS3208A  32 Inch Frameless HD LED Smart TV – Android 14, HD Display, 12 Month Warranty, HDMI, USB.",
-      "category": "Electronics",
-      "price": 120499,
-      "old_price": 250000,
-      "discount_percent": 51,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/84/5207914/1.jpg?1262",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-11T21:13:56+00:00",
-      "link": "https://www.jumia.com.ng/mi-mijs3208a-32-inch-frameless-hd-led-smart-tv-android-14-hd-display-12-month-warranty-hdmi-usb.-419702548.html"
-    },
-    {
       "id": "aa94348d56d00457",
       "store": "Jumia",
       "title": "AIDAILU Men's Sandals Casual Breathable PU Leather Shoes - Black",
@@ -3657,6 +4105,20 @@
       "link": "https://www.jumia.com.ng/oraimo-easycut-hair-clipper-super-powerful-motor-adjustable-lever-365-day-warranty-418564696.html"
     },
     {
+      "id": "e43584ad8809e22b",
+      "store": "Jumia",
+      "title": "Earbuds NE105 earphones Wireless Bluetooth 5.4 Earbuds, earphones, Headset for Android & iPhone, Wireless Earphone / Headphones Earbùds with bass",
+      "category": "Electronics",
+      "price": 6999,
+      "old_price": 14386,
+      "discount_percent": 51,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/70/0787814/1.jpg?2698",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-21T16:53:01+00:00",
+      "link": "https://www.jumia.com.ng/generic-earbuds-ne105-earphones-wireless-bluetooth-5.4-earbuds-earphones-headset-for-android-iphone-wireless-earphone-headphones-earbuds-with-bass-418787007.html"
+    },
+    {
       "id": "9f2fb89dcc12bd03",
       "store": "Jumia",
       "title": "Philly 30000mAh 66W Super Fast Charge Power banks",
@@ -3669,20 +4131,6 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:46+00:00",
       "link": "https://www.jumia.com.ng/philly-30000mah-66w-super-fast-charge-power-banks-418210832.html"
-    },
-    {
-      "id": "61cdf84ac6898285",
-      "store": "Jumia",
-      "title": "A Stylish Black Men's Rivet Belt",
-      "category": "Fashion",
-      "price": 3505,
-      "old_price": 7186,
-      "discount_percent": 51,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/49/8605914/1.jpg?8135",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-29T21:00:47+00:00",
-      "link": "https://www.jumia.com.ng/fashion-a-stylish-black-mens-rivet-belt-419506894.html"
     },
     {
       "id": "f6f18fb0758bafc6",
@@ -3699,20 +4147,6 @@
       "link": "https://www.jumia.com.ng/oraimo-opensnap-n-open-ear-true-wireless-earbuds-long-lasting-battery-life-411945174.html"
     },
     {
-      "id": "94c11038c902f025",
-      "store": "Jumia",
-      "title": "TOUPHY Hair Clipper/Rechargeable Hair Trimmer/Shaving Machine",
-      "category": "Beauty & Health",
-      "price": 11440,
-      "old_price": 23366,
-      "discount_percent": 51,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/91/7009833/1.jpg?0078",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-26T20:11:41+00:00",
-      "link": "https://www.jumia.com.ng/touphy-hair-clipperrechargeable-hair-trimmershaving-machine-338900719.html"
-    },
-    {
       "id": "d2dd9443e0cc39ae",
       "store": "Jumia",
       "title": "KETECH 10 Litres Extra Large Capacity Energy-saving Airfryer",
@@ -3725,6 +4159,20 @@
       "ends_at": null,
       "first_seen": "2026-12-04T23:19:41+00:00",
       "link": "https://www.jumia.com.ng/ketech-10-litres-extra-large-capacity-energy-saving-airfryer-420340509.html"
+    },
+    {
+      "id": "74d66231486a50e9",
+      "store": "Jumia",
+      "title": "Ranvic 30000mAh Fast Charging PowerBank with LED Flashlight&Built-in 4 Cables 6-Device Fast Charge Perfect for Travel & Emergency Essential-BLACK",
+      "category": "Phones",
+      "price": 14104,
+      "old_price": 28800,
+      "discount_percent": 51,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/51/6777814/1.jpg?6648",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-04T01:12:11+00:00",
+      "link": "https://www.jumia.com.ng/generic-ranvic-30000mah-fast-charging-powerbank-with-led-flashlightbuilt-in-4-cables-6-device-fast-charge-perfect-for-travel-emergency-essential-black-418777615.html"
     },
     {
       "id": "48c3aa145b7f6159",
@@ -3795,6 +4243,34 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:46+00:00",
       "link": "https://www.jumia.com.ng/kingelec-30000mah-power-banks-portable-super-fast-charger-418697569.html"
+    },
+    {
+      "id": "baaea7164a9bccdb",
+      "store": "Jumia",
+      "title": "GALUIN Men's Casual Low Top Breathable Sneakers Male Sport Shoes -White/Black",
+      "category": "Fashion",
+      "price": 8500,
+      "old_price": 17280,
+      "discount_percent": 50,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/06/3670423/1.jpg?6418",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-23T19:06:19+00:00",
+      "link": "https://www.jumia.com.ng/galuin-mens-casual-low-top-breathable-sneakers-male-sport-shoes-whiteblack-324076360.html"
+    },
+    {
+      "id": "7ba65f20c4bde3ab",
+      "store": "Jumia",
+      "title": "Yinowo PC19 50000mAh power bank 22.5W Super Fast Charge with four charging ports（New version）",
+      "category": "Phones",
+      "price": 26264,
+      "old_price": 53280,
+      "discount_percent": 50,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/73/7468814/1.jpg?2610",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-11T21:13:46+00:00",
+      "link": "https://www.jumia.com.ng/yinowo-pc19-50000mah-power-bank-22.5w-super-fast-charge-with-four-charging-portsnew-version-418864737.html"
     },
     {
       "id": "6cebe4bd739a084a",
@@ -3965,20 +4441,6 @@
       "link": "https://www.jumia.com.ng/pabani-red-rose-with-gold-tassel-chain-brooch-mens-suit-accessory-for-weddings-receptions-420565926.html"
     },
     {
-      "id": "e43584ad8809e22b",
-      "store": "Jumia",
-      "title": "Earbuds NE105 earphones Wireless Bluetooth 5.4 Earbuds, earphones, Headset for Android & iPhone, Wireless Earphone / Headphones Earbùds with bass",
-      "category": "Electronics",
-      "price": 7198,
-      "old_price": 14386,
-      "discount_percent": 49,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/70/0787814/1.jpg?2698",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-21T16:53:01+00:00",
-      "link": "https://www.jumia.com.ng/generic-earbuds-ne105-earphones-wireless-bluetooth-5.4-earbuds-earphones-headset-for-android-iphone-wireless-earphone-headphones-earbuds-with-bass-418787007.html"
-    },
-    {
       "id": "2f7aeafc6ca088e3",
       "store": "Jumia",
       "title": "CYFAZA 200g X 0.01g Mini Digital Grams Scale Pocket Jewelry Scale",
@@ -4007,18 +4469,18 @@
       "link": "https://www.jumia.com.ng/kitcha-3pcs-large-capacity-plastic-water-bottle-set-1200ml-car-tumbler-with-handle-straw-700ml-sports-bottle-260ml-mini-cup-reusable-drinking-cups-419129782.html"
     },
     {
-      "id": "7ba65f20c4bde3ab",
+      "id": "61cdf84ac6898285",
       "store": "Jumia",
-      "title": "Yinowo PC19 50000mAh power bank 22.5W Super Fast Charge with four charging ports（New version）",
-      "category": "Phones",
-      "price": 26800,
-      "old_price": 53280,
+      "title": "A Stylish Black Men's Rivet Belt",
+      "category": "Fashion",
+      "price": 3613,
+      "old_price": 7186,
       "discount_percent": 49,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/73/7468814/1.jpg?2610",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/49/8605914/1.jpg?8135",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-10-11T21:13:46+00:00",
-      "link": "https://www.jumia.com.ng/yinowo-pc19-50000mah-power-bank-22.5w-super-fast-charge-with-four-charging-portsnew-version-418864737.html"
+      "first_seen": "2026-10-29T21:00:47+00:00",
+      "link": "https://www.jumia.com.ng/fashion-a-stylish-black-mens-rivet-belt-419506894.html"
     },
     {
       "id": "5ccc38e871836b99",
@@ -4133,6 +4595,20 @@
       "link": "https://www.jumia.com.ng/fashion-fashion-ladies-shoes-anti-slip-women-shoes-sneakers-women-362989859.html"
     },
     {
+      "id": "dc0510277c945679",
+      "store": "Jumia",
+      "title": "AKT 1.5mm² Single Core PVC Electric Wire, Oxygen-Free Copper Cable 450/750V 100M Roll for Indoor Wiring",
+      "category": "Home & Kitchen",
+      "price": 43820,
+      "old_price": 86154,
+      "discount_percent": 49,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/96/1045024/1.jpg?0400",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-09T17:59:45+00:00",
+      "link": "https://www.jumia.com.ng/akt-1.5mm-single-core-pvc-electric-wire-oxygen-free-copper-cable-450750v-100m-roll-for-indoor-wiring-420540169.html"
+    },
+    {
       "id": "7192940b847209e7",
       "store": "Jumia",
       "title": "Dou-color Hip Hop Spinning Smiley Pendant Necklace-silver",
@@ -4187,6 +4663,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
       "link": "https://www.jumia.com.ng/generic-5-piece-matte-black-adhesive-corner-shower-caddy-organizer-set-420165715.html"
+    },
+    {
+      "id": "bfdcff8ad2f1c2f8",
+      "store": "Jumia",
+      "title": "Ergonomic Memory Foam Mouse Pad Wrist Rest Support Wrist Cushion Support – Lightweight Rest Comfortable Gel Mousepad for Mice Pad, Pain Relief, at Home or Work",
+      "category": "Other",
+      "price": 3690,
+      "old_price": 7200,
+      "discount_percent": 48,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/93/0573914/1.jpg?0631",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-ergonomic-memory-foam-mouse-pad-wrist-rest-support-wrist-cushion-support-lightweight-rest-comfortable-gel-mousepad-for-mice-pad-pain-relief-at-home-or-work-419375039.html"
     },
     {
       "id": "9080c9525c9ce618",
@@ -4287,6 +4777,34 @@
       "link": "https://www.jumia.com.ng/bichu-lint-remover-4-rollers-420282121.html"
     },
     {
+      "id": "b6b138dc6e4e00aa",
+      "store": "Jumia",
+      "title": "AKT LED Bulb 10W/15W/20W, B22 LED Light Bulb, Cool White 9000K, 800LM, Energy Saving Non-Dimmable, 1000 Hours, 10 Pieces",
+      "category": "Home & Kitchen",
+      "price": 11398,
+      "old_price": 21999,
+      "discount_percent": 48,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/70/7743024/1.jpg?9067",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-led-bulb-10w15w20w-b22-led-light-bulb-cool-white-9000k-800lm-energy-saving-non-dimmable-1000-hours-10-pieces-420347707.html"
+    },
+    {
+      "id": "772296741bc5cf2d",
+      "store": "Jumia",
+      "title": "Blender Replacement Accessory Set 5 Pack – Seal Ring, 6-Blade, Sensor, Fixing Disc & Puller – Fits Silver Crest & Other Blender 1/2/3L",
+      "category": "Home & Kitchen",
+      "price": 8299,
+      "old_price": 15999,
+      "discount_percent": 48,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/38/0349914/1.jpg?6002",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-blender-replacement-accessory-set-5-pack-seal-ring-6-blade-sensor-fixing-disc-puller-fits-silver-crest-other-blender-123l-419943083.html"
+    },
+    {
       "id": "ba8682eebfe13f69",
       "store": "Jumia",
       "title": "EASYPIE EASYPIE 30000mAh Power Bank 2 USB Fast Charger Ultra Slim, Outdoor & Travel",
@@ -4299,6 +4817,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:48+00:00",
       "link": "https://www.jumia.com.ng/easypie-easypie-30000mah-power-bank-2-usb-fast-charger-ultra-slim-outdoor-travel-419062342.html"
+    },
+    {
+      "id": "9aad6028a5e4fa70",
+      "store": "Jumia",
+      "title": "Dou-color Men's 2-in-1 short-sleeved T-shirt & shorts set - black and white",
+      "category": "Fashion",
+      "price": 5980,
+      "old_price": 11520,
+      "discount_percent": 48,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/48/8166143/1.jpg?0946",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-12T19:46:39+00:00",
+      "link": "https://www.jumia.com.ng/dou-color-mens-2-in-1-short-sleeved-t-shirt-shorts-set-black-and-white-341661884.html"
     },
     {
       "id": "13b3baa785b9cfa3",
@@ -4805,18 +5337,18 @@
       "link": "https://www.jumia.com.ng/alagzi-mens-2025-new-fashion-trend-sports-shoes-white-257658051.html"
     },
     {
-      "id": "8722c0c2dd8492d3",
+      "id": "4929e9acc58358c1",
       "store": "Jumia",
-      "title": "2.4G Wireless Ergonomic Vertical Mouse 6 Keys Adjustable DPI – USB Optical Mouse for Laptop & PC",
+      "title": "3 Lens 4G Solar CCTV Camera – Wireless Outdoor PTZ Security Camera with Night Vision, Motion Detection, SIM Card & V380 Pro App",
       "category": "Electronics",
-      "price": 4127,
-      "old_price": 7517,
+      "price": 57588,
+      "old_price": 105000,
       "discount_percent": 45,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/50/9217914/1.jpg?2373",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/37/8366814/1.jpg?3036",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-12-25T18:47:07+00:00",
-      "link": "https://www.jumia.com.ng/generic-2.4g-wireless-ergonomic-vertical-mouse-6-keys-adjustable-dpi-usb-optical-mouse-for-laptop-pc-419712905.html"
+      "first_seen": "2026-10-23T13:01:26+00:00",
+      "link": "https://www.jumia.com.ng/3-lens-4g-solar-cctv-camera-wireless-outdoor-ptz-security-camera-with-night-vision-motion-detection-sim-card-v380-pro-app-generic-mpg12013735.html"
     },
     {
       "id": "1484e4102cb50836",
@@ -4915,6 +5447,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:14:55+00:00",
       "link": "https://www.jumia.com.ng/galuin-mens-casual-board-shoes-running-sneakers-black-337811834.html"
+    },
+    {
+      "id": "3044315104f7ddd5",
+      "store": "Jumia",
+      "title": "Lightweight Portable Tripod Stand With Remote Control",
+      "category": "Phones",
+      "price": 7978,
+      "old_price": 14400,
+      "discount_percent": 44,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/95/4843973/1.jpg?8481",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-25T14:31:56+00:00",
+      "link": "https://www.jumia.com.ng/generic-lightweight-portable-tripod-stand-with-remote-control-379348459.html"
     },
     {
       "id": "7587f521f33c5d6d",
@@ -5097,6 +5643,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
       "link": "https://www.jumia.com.ng/river-3-max-portable-power-station-with-286wh-extra-battery-572wh-lfp-battery-1200w-output-wireless-connection-for-home-backup-2-years-warranty-ecoflow-mpg12075606.html"
+    },
+    {
+      "id": "640e499f41e3be36",
+      "store": "Jumia",
+      "title": "P9 Wireless Bluetooth Headphones Deep Bass Noise Cancelling Foldable Gaming Head Sets For Android & IOS",
+      "category": "Phones",
+      "price": 6361,
+      "old_price": 11232,
+      "discount_percent": 43,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/55/9061614/1.jpg?2786",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-13T08:41:20+00:00",
+      "link": "https://www.jumia.com.ng/generic-p9-wireless-bluetooth-headphones-deep-bass-noise-cancelling-foldable-gaming-head-sets-for-android-ios-416160955.html"
     },
     {
       "id": "ee88482736f3b1ef",
@@ -5351,20 +5911,6 @@
       "link": "https://www.jumia.com.ng/oipetluck-clipfree-open-ear-headphones-upgraded-v6.1-bluetooth-wireless-headsets-comfort-snug-fit-clip-on-earbuds-smart-power-display-50h-playtime-headphones-for-women-gifts-sports-workoutsblack-419449039.html"
     },
     {
-      "id": "640e499f41e3be36",
-      "store": "Jumia",
-      "title": "P9 Wireless Bluetooth Headphones Deep Bass Noise Cancelling Foldable Gaming Head Sets For Android & IOS",
-      "category": "Phones",
-      "price": 6440,
-      "old_price": 11232,
-      "discount_percent": 42,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/55/9061614/1.jpg?2786",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-13T08:41:20+00:00",
-      "link": "https://www.jumia.com.ng/generic-p9-wireless-bluetooth-headphones-deep-bass-noise-cancelling-foldable-gaming-head-sets-for-android-ios-416160955.html"
-    },
-    {
       "id": "bb6c4051ff22324a",
       "store": "Jumia",
       "title": "Atouch The New ATOUCH Business Office Tablet PC X18 With A 7  Inch Screen And 8GB + 256GB Storage Grey",
@@ -5407,6 +5953,34 @@
       "link": "https://www.jumia.com.ng/c-idea-cm10500-plus-high-performance-tablet-large-storage-8gb1tb-hd-display-grey-359587612.html"
     },
     {
+      "id": "ad0715d51e524be3",
+      "store": "Jumia",
+      "title": "EAGEAT Unisex Anti Blue Light Protective Computer Screen Glasses",
+      "category": "Beauty & Health",
+      "price": 1910,
+      "old_price": 3318,
+      "discount_percent": 42,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/72/0127612/1.jpg?6475",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-11T21:14:58+00:00",
+      "link": "https://www.jumia.com.ng/eageat-unisex-anti-blue-light-protective-computer-screen-glasses-216721027.html"
+    },
+    {
+      "id": "8a47eb7c4f000eec",
+      "store": "Jumia",
+      "title": "3 Lens 4G Solar CCTV Camera – Wireless Outdoor PTZ Security Camera with Night Vision, Motion Detection, SIM Card & V380 Pro App",
+      "category": "Electronics",
+      "price": 57588,
+      "old_price": 100000,
+      "discount_percent": 42,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/76/8366814/1.jpg?2939",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-11T21:13:56+00:00",
+      "link": "https://www.jumia.com.ng/generic-3-lens-4g-solar-cctv-camera-wireless-outdoor-ptz-security-camera-with-night-vision-motion-detection-sim-card-v380-pro-app-418663867.html"
+    },
+    {
       "id": "8b67e0fbea1ae460",
       "store": "Jumia",
       "title": "ALagzi 2024 Men's Fashion Casual Sports Long Sleeve Suit - White",
@@ -5433,20 +6007,6 @@
       "ends_at": null,
       "first_seen": "2026-12-08T15:38:13+00:00",
       "link": "https://www.jumia.com.ng/samsung-55-qled-4k-vision-ai-smart-tvq4-ai-processor-100-color-volume-with-quantum-dot-bixby-color-booster-pro-motion-xcelerator-q-symphonysolarcell-remote-ots-lite-allm-3-hdmi-usb-a-1-bluetooth-5.3-3-bezelless-black-color-wi-fi-5-419958070.html"
-    },
-    {
-      "id": "8a47eb7c4f000eec",
-      "store": "Jumia",
-      "title": "3 Lens 4G Solar CCTV Camera – Wireless Outdoor PTZ Security Camera with Night Vision, Motion Detection, SIM Card & V380 Pro App",
-      "category": "Electronics",
-      "price": 57700,
-      "old_price": 100000,
-      "discount_percent": 42,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/76/8366814/1.jpg?2939",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-11T21:13:56+00:00",
-      "link": "https://www.jumia.com.ng/generic-3-lens-4g-solar-cctv-camera-wireless-outdoor-ptz-security-camera-with-night-vision-motion-detection-sim-card-v380-pro-app-418663867.html"
     },
     {
       "id": "70afb9fa32a894a1",
@@ -5533,6 +6093,20 @@
       "link": "https://www.jumia.com.ng/samsung-243l-tmf-digital-inverter-technologyflexible-storage-cool-wall-easy-slide-shelf-inox-silver-rt22har4dsank-419437195.html"
     },
     {
+      "id": "9793c6b62e8ae6b3",
+      "store": "Jumia",
+      "title": "QOXBFIE Full Touch Screen Smart Bluetooth Call Smartwatch - For Android and iOS",
+      "category": "Fashion",
+      "price": 5041,
+      "old_price": 8640,
+      "discount_percent": 41,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/52/5789914/1.jpg?2224",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/qoxbfie-full-touch-screen-smart-bluetooth-call-smartwatch-for-android-and-ios-419987525.html"
+    },
+    {
       "id": "c992a3eb6ffcc6ee",
       "store": "Jumia",
       "title": "Djack 2.1 Surround Bass Multimedia Bluetooth Home Theater System With Remote Control-DJ 3902",
@@ -5561,6 +6135,20 @@
       "link": "https://www.jumia.com.ng/generic-10-sheets-pvc-waterproof-marble-wall-stickers-60x30cm-self-adhesive-for-kitchen-bathroom-decor-415125066.html"
     },
     {
+      "id": "e7fa2090b86767bb",
+      "store": "Jumia",
+      "title": "ShadowLuxe New Cut Edge Presbyopic Glasses Frameless HD Anti Blue  Anti Fatigue Presbyopia Clear Glasses",
+      "category": "Other",
+      "price": 4311,
+      "old_price": 7350,
+      "discount_percent": 41,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/32/4212814/1.jpg?8454",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/shadowluxe-new-cut-edge-presbyopic-glasses-frameless-hd-anti-blue-anti-fatigue-presbyopia-clear-glasses-418212423.html"
+    },
+    {
       "id": "22d1931da8ac39de",
       "store": "Jumia",
       "title": "Pride Wolf 2-in-1 Professional Hair Straightener & Curler - Ceramic Flat Iron",
@@ -5575,18 +6163,18 @@
       "link": "https://www.jumia.com.ng/pride-wolf-2-in-1-professional-hair-straightener-curler-ceramic-flat-iron-419910708.html"
     },
     {
-      "id": "ad0715d51e524be3",
+      "id": "b711423c8c81bd85",
       "store": "Jumia",
-      "title": "EAGEAT Unisex Anti Blue Light Protective Computer Screen Glasses",
-      "category": "Beauty & Health",
-      "price": 1949,
-      "old_price": 3318,
+      "title": "STONE-TECH TV Guard Voltage Protection",
+      "category": "Electronics",
+      "price": 4990,
+      "old_price": 8500,
       "discount_percent": 41,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/72/0127612/1.jpg?6475",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/97/8904612/1.jpg?8372",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-10-11T21:14:58+00:00",
-      "link": "https://www.jumia.com.ng/eageat-unisex-anti-blue-light-protective-computer-screen-glasses-216721027.html"
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/stone-tech-tv-guard-voltage-protection-216409879.html"
     },
     {
       "id": "8c978adb03ae5f58",
@@ -5659,6 +6247,20 @@
       "link": "https://www.jumia.com.ng/hair-electric-hot-comb-straightener-generic-mpg2557425.html"
     },
     {
+      "id": "1555a7f33b0ec58b",
+      "store": "Jumia",
+      "title": "Dou-color Men's 2-in-1 Short Sleeved T-shirt&Shorts Set - Black",
+      "category": "Fashion",
+      "price": 8300,
+      "old_price": 14054,
+      "discount_percent": 40,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/03/3146082/1.jpg?1880",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-19T20:52:14+00:00",
+      "link": "https://www.jumia.com.ng/dou-color-mens-2-in-1-short-sleeved-t-shirtshorts-set-black-280641330.html"
+    },
+    {
       "id": "f8e066df0d6aecd4",
       "store": "Jumia",
       "title": "Dou-color Men's 2-in-1 Short Sleeved Long Pants Set - White",
@@ -5701,20 +6303,6 @@
       "link": "https://www.jumia.com.ng/dou-color-mens-balance-printed-2-in-1-short-sleeved-t-shirt-and-pants-set-brown-418966005.html"
     },
     {
-      "id": "85a48d2e680c39c4",
-      "store": "Jumia",
-      "title": "COLASOLAR COLA 1000 PLUS SOLAR GENERATOR + POWER BANK",
-      "category": "Home & Kitchen",
-      "price": 296400,
-      "old_price": 500000,
-      "discount_percent": 40,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/97/1009914/1.jpg?8362",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-08T15:38:23+00:00",
-      "link": "https://www.jumia.com.ng/colasolar-cola-1000-plus-solar-generator-power-bank-419900179.html"
-    },
-    {
       "id": "faaea8dd298e8e17",
       "store": "Jumia",
       "title": "C Idea CM10500 Plus Android 14 Tablet 10.36\" 2K Screen 8GB RAM 1TB Storage Green",
@@ -5741,6 +6329,20 @@
       "ends_at": null,
       "first_seen": "2026-10-12T00:46:06+00:00",
       "link": "https://www.jumia.com.ng/generic-wooden-hanger-10-pieces-76720959.html"
+    },
+    {
+      "id": "6d707f1a90598102",
+      "store": "Jumia",
+      "title": "AKT Solar Powered Street Light 100W/150W/200W for Estate Boundaries, Farm Entrances and Public Areas with Radar Motion Detection",
+      "category": "Home & Kitchen",
+      "price": 68625,
+      "old_price": 115385,
+      "discount_percent": 40,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/95/2893024/1.jpg?9158",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-solar-powered-street-light-100w150w200w-for-estate-boundaries-farm-entrances-and-public-areas-with-radar-motion-detection-420398259.html"
     },
     {
       "id": "92d07e3654d73acd",
@@ -5967,20 +6569,6 @@
       "link": "https://www.jumia.com.ng/djack-3.1-super-bass-bluetooth-multimedia-home-theater-system-with-remote-control-akd3l-419212497.html"
     },
     {
-      "id": "69e9ea8bfb2aa681",
-      "store": "Jumia",
-      "title": "Djack 3.1 Hi-Fi Bluetooth Home Theater System With Remote Control+1 YEAR WARRANTY-AK 503",
-      "category": "Electronics",
-      "price": 50349,
-      "old_price": 83000,
-      "discount_percent": 39,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/57/8012914/1.jpg?9859",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-27T15:25:38+00:00",
-      "link": "https://www.jumia.com.ng/djack-3.1-hi-fi-bluetooth-home-theater-system-with-remote-control1-year-warranty-ak-503-419210875.html"
-    },
-    {
       "id": "dadd6fda8e85d93e",
       "store": "Jumia",
       "title": "1.99 Inch IP67 Waterproof Full Touch Smart Watch",
@@ -6149,18 +6737,32 @@
       "link": "https://www.jumia.com.ng/generic-cross-border-exclusivewireless-earpods-bluetooth-earphones-black-418990018.html"
     },
     {
-      "id": "760942e90b7f6f00",
+      "id": "2cc209d1dc706bf2",
       "store": "Jumia",
-      "title": "MIDIA Ladies' Small square package  Women's bag handbag crossbody bag-black",
-      "category": "Fashion",
-      "price": 10667,
-      "old_price": 17280,
+      "title": "AKT 400W/500W Solar Street Lamp for Rural Roads, Farm Entrances and Estate Boundaries, featuring 2835 0.5W LEDs, Radar Light Control, Remote Operation, Night Lighting, 45W Monocrystalline Panel, 3.2V LiFePO4 Battery, Transparent PC Lens and Mounting Bracket",
+      "category": "Home & Kitchen",
+      "price": 118748,
+      "old_price": 192308,
       "discount_percent": 38,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/13/6372014/1.jpg?2242",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/31/9944024/1.jpg?7189",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-11-06T01:31:21+00:00",
-      "link": "https://www.jumia.com.ng/fashion-midia-ladies-small-square-package-womens-bag-handbag-crossbody-bag-black-410273631.html"
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-400w500w-solar-street-lamp-for-rural-roads-farm-entrances-and-estate-boundaries-featuring-2835-0.5w-leds-radar-light-control-remote-operation-night-lighting-45w-monocrystalline-panel-3.2v-lifepo4-battery-transparent-pc-lens-and-mounting-bracket-420449913.html"
+    },
+    {
+      "id": "b83d39e0fd55e8bb",
+      "store": "Jumia",
+      "title": "AKT Outdoor LED Solar Street Light 600W with T-Type Integrated Design, 144 LEDs, Smart Radar Control, Timer Mode, 25% Dimming, Charging Indicator, White ABS Housing and Clear PS Lens for Village Roads, Gates, Yards, Driveways, Parking Lots and Public Areas",
+      "category": "Home & Kitchen",
+      "price": 137748,
+      "old_price": 223077,
+      "discount_percent": 38,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/38/9754024/1.jpg?3303",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-08T15:38:23+00:00",
+      "link": "https://www.jumia.com.ng/akt-outdoor-led-solar-street-light-600w-with-t-type-integrated-design-144-leds-smart-radar-control-timer-mode-25-dimming-charging-indicator-white-abs-housing-and-clear-ps-lens-for-village-roads-gates-yards-driveways-parking-lots-and-public-areas-420457983.html"
     },
     {
       "id": "39c71d841e5c355d",
@@ -6303,20 +6905,6 @@
       "link": "https://www.jumia.com.ng/dou-color-mens-polo-shirt-business-casual-t-shirt-white-273206891.html"
     },
     {
-      "id": "014ce1fdf0c2d6fe",
-      "store": "Jumia",
-      "title": "LVYMB 2025 New Exclusive Limited Edition Men's Fashion Sneaker Shoes- White- Free Size EU40-45",
-      "category": "Fashion",
-      "price": 12399,
-      "old_price": 19901,
-      "discount_percent": 37,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/03/6684404/1.jpg?8154",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-18T05:33:32+00:00",
-      "link": "https://www.jumia.com.ng/lvymb-2025-new-exclusive-limited-edition-mens-fashion-sneaker-shoes-white-free-size-eu40-45-404486630.html"
-    },
-    {
       "id": "b21fc412dbca3502",
       "store": "Jumia",
       "title": "NESTLE Golden Morn Grainsmart 900g + EXTRA 50g",
@@ -6357,6 +6945,20 @@
       "ends_at": null,
       "first_seen": "2026-11-02T17:18:38+00:00",
       "link": "https://www.jumia.com.ng/djack-2.1-powerful-high-bass-bluetooth-home-theater-system-with-remote-control-dj-8662-419236441.html"
+    },
+    {
+      "id": "e4303416935e9620",
+      "store": "Jumia",
+      "title": "6pcs/set New Vintage Stone Moon Bracelet Set Bohemian Geometric Gold Color Silver Color Tassel Metal Bracelets Jewelry Gift",
+      "category": "Other",
+      "price": 2520,
+      "old_price": 4032,
+      "discount_percent": 37,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/96/0563914/1.jpg?8024",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/fashion-6pcsset-new-vintage-stone-moon-bracelet-set-bohemian-geometric-gold-color-silver-color-tassel-metal-bracelets-jewelry-gift-419365069.html"
     },
     {
       "id": "250e3d9894cb7342",
@@ -6511,6 +7113,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:14+00:00",
       "link": "https://www.jumia.com.ng/qoxbfie-series-10-bluetooth-calling-smart-watch-for-ios-android-395356867.html"
+    },
+    {
+      "id": "014ce1fdf0c2d6fe",
+      "store": "Jumia",
+      "title": "LVYMB 2025 New Exclusive Limited Edition Men's Fashion Sneaker Shoes- White- Free Size EU40-45",
+      "category": "Fashion",
+      "price": 12599,
+      "old_price": 19901,
+      "discount_percent": 36,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/03/6684404/1.jpg?8154",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-18T05:33:32+00:00",
+      "link": "https://www.jumia.com.ng/lvymb-2025-new-exclusive-limited-edition-mens-fashion-sneaker-shoes-white-free-size-eu40-45-404486630.html"
     },
     {
       "id": "e558eb2ad2575db0",
@@ -6737,18 +7353,32 @@
       "link": "https://www.jumia.com.ng/poedagar-premium-high-quality-hard-core-glass-stainless-steel-watch-water-resistant-419156237.html"
     },
     {
-      "id": "e80377dbf4a469d2",
+      "id": "3ff72481392ca89b",
       "store": "Jumia",
-      "title": "GALUIN Men's Sandals Casual Breathable PU Leather Shoes Soft-Sole",
-      "category": "Fashion",
-      "price": 11160,
-      "old_price": 17194,
+      "title": "Hisense 20 Litres Microwave (H20MOWS14) - White With 1 Year Warranty",
+      "category": "Home & Kitchen",
+      "price": 66980,
+      "old_price": 103231,
       "discount_percent": 35,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/17/3474491/1.jpg?5295",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/26/9178004/1.jpg?5876",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-11-17T13:34:05+00:00",
-      "link": "https://www.jumia.com.ng/galuin-mens-sandals-casual-breathable-pu-leather-shoes-soft-sole-194474371.html"
+      "first_seen": "2026-10-19T16:53:34+00:00",
+      "link": "https://www.jumia.com.ng/hisense-20-litres-microwave-h20mows14-white-with-1-year-warranty-400871962.html"
+    },
+    {
+      "id": "d77ff07591555390",
+      "store": "Jumia",
+      "title": "Magic Moments Premium Grain Vodka 75cl",
+      "category": "Groceries",
+      "price": 6490,
+      "old_price": 10000,
+      "discount_percent": 35,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/91/9437814/1.jpg?8911",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-04T09:14:23+00:00",
+      "link": "https://www.jumia.com.ng/magic-moments-premium-grain-vodka-75cl-418734919.html"
     },
     {
       "id": "e48888b17cf6159a",
@@ -6835,18 +7465,32 @@
       "link": "https://www.jumia.com.ng/mi-3.1-multimedia-sound-system-bluetooth-usbsdfm-led-main-speaker-deep-bass-home-audio-home-theater-419431695.html"
     },
     {
-      "id": "ac8614ff349e4f90",
+      "id": "0990119cfe0a394e",
       "store": "Jumia",
-      "title": "Qasa Rechargeable Fan replacement  Lead-Acid Battery 12V 4.5Ah QBT-0045A12V (26C)",
-      "category": "Electronics",
-      "price": 17000,
-      "old_price": 26000,
+      "title": "Mtng MTÑ CAT4 K12 -4G LTE Router +Data Sim Card (NO POWERBANK..)",
+      "category": "Other",
+      "price": 9800,
+      "old_price": 15000,
       "discount_percent": 34,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/98/8537104/1.jpg?5045",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/42/7427914/1.jpg?5820",
       "promo_code": null,
       "ends_at": null,
-      "first_seen": "2026-10-31T16:53:39+00:00",
-      "link": "https://www.jumia.com.ng/qasa-rechargeable-fan-replacement-lead-acid-battery-12v-4.5ah-qbt-0045a12v-26c-401735889.html"
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/mtng-mt-cat4-k12-4g-lte-router-data-sim-card-no-powerbank..-419724724.html"
+    },
+    {
+      "id": "e3584d63d6bec25c",
+      "store": "Jumia",
+      "title": "Dou-color Men's Fashion 2-in-1 Short Sleeve&Shorts Set - White",
+      "category": "Fashion",
+      "price": 5857,
+      "old_price": 8942,
+      "discount_percent": 34,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/87/3336082/1.jpg?9069",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-26T13:59:45+00:00",
+      "link": "https://www.jumia.com.ng/dou-color-mens-fashion-2-in-1-short-sleeveshorts-set-white-280633378.html"
     },
     {
       "id": "9fe4c238464c478b",
@@ -6875,6 +7519,20 @@
       "ends_at": null,
       "first_seen": "2026-12-26T14:58:12+00:00",
       "link": "https://www.jumia.com.ng/dou-color-mens-streetwear-tokyo-racing-graphic-short-sleeve-t-shirt-beige-relaxed-crew-neck-casual-top-418698196.html"
+    },
+    {
+      "id": "805d0be6ad84dd66",
+      "store": "Jumia",
+      "title": "Women Shoes Sandals Heels Ladies Shoes Casual Shoes",
+      "category": "Fashion",
+      "price": 8525,
+      "old_price": 12960,
+      "discount_percent": 34,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/71/1392804/1.jpg?2145",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-11T21:14:51+00:00",
+      "link": "https://www.jumia.com.ng/fashion-women-shoes-sandals-heels-ladies-shoes-casual-shoes-408293117.html"
     },
     {
       "id": "a8179ec0eb6f4a14",
@@ -7171,6 +7829,34 @@
       "link": "https://www.jumia.com.ng/galuin-mens-trendy-casual-sneakers-white-337811918.html"
     },
     {
+      "id": "e80377dbf4a469d2",
+      "store": "Jumia",
+      "title": "GALUIN Men's Sandals Casual Breathable PU Leather Shoes Soft-Sole",
+      "category": "Fashion",
+      "price": 11500,
+      "old_price": 17194,
+      "discount_percent": 33,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/17/3474491/1.jpg?5295",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-17T13:34:05+00:00",
+      "link": "https://www.jumia.com.ng/galuin-mens-sandals-casual-breathable-pu-leather-shoes-soft-sole-194474371.html"
+    },
+    {
+      "id": "b4227f31ad1d2dbf",
+      "store": "Jumia",
+      "title": "Anycast TV Stick Wifi Dongle HDMI Mirror Screen Display Projector",
+      "category": "Electronics",
+      "price": 9648,
+      "old_price": 14386,
+      "discount_percent": 32,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/65/7443072/1.jpg?7621",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/anycast-tv-stick-wifi-dongle-hdmi-mirror-screen-display-projector-270344756.html"
+    },
+    {
       "id": "51edc6829f69e2be",
       "store": "Jumia",
       "title": "168W UV LED Nail Lamp, Fast Dryers+9pcs Manicure Tools",
@@ -7269,20 +7955,6 @@
       "link": "https://www.jumia.com.ng/aeon-85l-double-door-fridge-art108gj-dark-grey-1-year-warranty-401319086.html"
     },
     {
-      "id": "19b87636a6eea462",
-      "store": "Jumia",
-      "title": "LP LP 32 Digital TV,Frameless , 1366*768 Resolution, 2 HDMI + 2 USB Ports+ 12 MONTHS WARRANTY",
-      "category": "Electronics",
-      "price": 96500,
-      "old_price": 142560,
-      "discount_percent": 32,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/42/5749814/1.jpg?8282",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-11T21:13:56+00:00",
-      "link": "https://www.jumia.com.ng/lp-lp-32-digital-tvframeless-1366768-resolution-2-hdmi-2-usb-ports-12-months-warranty-418947524.html"
-    },
-    {
       "id": "76bfb900b6ac118c",
       "store": "Jumia",
       "title": "Cynova Black Rose Gold 5 Pcs Butterfly Jewelry Set Watch Bracelet Necklace",
@@ -7309,34 +7981,6 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:47+00:00",
       "link": "https://www.jumia.com.ng/golden-terra-700ml-soya-oil-402302006.html"
-    },
-    {
-      "id": "4da68be2d2e9fae6",
-      "store": "Jumia",
-      "title": "HANSEN 2.2 Liters Powerful Fast Heating Electric Jug Kettle- Silver",
-      "category": "Home & Kitchen",
-      "price": 5765,
-      "old_price": 8500,
-      "discount_percent": 32,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/14/1284024/1.jpg?3306",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-30T17:00:02+00:00",
-      "link": "https://www.jumia.com.ng/hansen-2.2-liters-powerful-fast-heating-electric-jug-kettle-silver-420482141.html"
-    },
-    {
-      "id": "146b0c58f59025d4",
-      "store": "Jumia",
-      "title": "Peaks 3000W Modified Sine Wave Power Inverter – 12V DC to 220V AC with Dual USB Ports",
-      "category": "Electronics",
-      "price": 20351,
-      "old_price": 30000,
-      "discount_percent": 32,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/56/7495814/1.jpg?8678",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-11T21:14:02+00:00",
-      "link": "https://www.jumia.com.ng/generic-peaks-3000w-modified-sine-wave-power-inverter-12v-dc-to-220v-ac-with-dual-usb-ports-418594765.html"
     },
     {
       "id": "177866c6c752aad4",
@@ -7437,20 +8081,6 @@
       "link": "https://www.jumia.com.ng/black-white-invisible-clear-anti-perspirant-spray-for-women-48h-200ml-pack-of-2-nivea-mpg1657655.html"
     },
     {
-      "id": "2794b79d0f2cab6e",
-      "store": "Jumia",
-      "title": "Sonivia Bluetooth Home Theater Sound System with Extra bass.",
-      "category": "Electronics",
-      "price": 34000,
-      "old_price": 50000,
-      "discount_percent": 32,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/13/6332024/1.jpg?0985",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-11T21:13:56+00:00",
-      "link": "https://www.jumia.com.ng/generic-sonivia-bluetooth-home-theater-sound-system-with-extra-bass.-420233631.html"
-    },
-    {
       "id": "336355871893a04f",
       "store": "Jumia",
       "title": "10” SDD pixie curl’s fringe",
@@ -7483,7 +8113,7 @@
       "store": "Jumia",
       "title": "Digital Blood Pressure Monitor BP Measurement Machine",
       "category": "Beauty & Health",
-      "price": 9597,
+      "price": 9599,
       "old_price": 14112,
       "discount_percent": 31,
       "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/48/8576814/1.jpg?7524",
@@ -7491,6 +8121,20 @@
       "ends_at": null,
       "first_seen": "2026-10-29T17:11:19+00:00",
       "link": "https://www.jumia.com.ng/generic-digital-blood-pressure-monitor-bp-measurement-machine-418675884.html"
+    },
+    {
+      "id": "55f12d3c987581e2",
+      "store": "Jumia",
+      "title": "Dou-color  Men's 2-in-1 Short Sleeved T-shirt And Pants Set - Black",
+      "category": "Fashion",
+      "price": 9800,
+      "old_price": 14400,
+      "discount_percent": 31,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/75/5258382/1.jpg?8614",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-12T00:46:30+00:00",
+      "link": "https://www.jumia.com.ng/dou-color-mens-2-in-1-short-sleeved-t-shirt-and-pants-set-black-283852557.html"
     },
     {
       "id": "3655d6f30da3b7df",
@@ -7535,20 +8179,6 @@
       "link": "https://www.jumia.com.ng/tvvyford-16-inches-solar-rechargeable-standing-fan-acdc-solar-panelled-bulbs-420372948.html"
     },
     {
-      "id": "bb6ddf40ae5900de",
-      "store": "Jumia",
-      "title": "MingDe era Earbuds Wireless Bluetooth Earpods with Deep Bass Earphones, Long Playtime Headphones",
-      "category": "Electronics",
-      "price": 8890,
-      "old_price": 12960,
-      "discount_percent": 31,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/95/4322914/1.jpg?9774",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-01T02:27:23+00:00",
-      "link": "https://www.jumia.com.ng/mingde-era-earbuds-wireless-bluetooth-earpods-with-deep-bass-earphones-long-playtime-headphones-419223459.html"
-    },
-    {
       "id": "f7a63633b52e9dcf",
       "store": "Jumia",
       "title": "Yinowo 50000 mAh power bank 22.5W Super Fast Charge & LED Light for Outages",
@@ -7561,6 +8191,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:46+00:00",
       "link": "https://www.jumia.com.ng/50000-mah-power-bank-22.5w-super-fast-charge-led-light-for-outages-yinowo-mpg12029111.html"
+    },
+    {
+      "id": "bb6ddf40ae5900de",
+      "store": "Jumia",
+      "title": "MingDe era Earbuds Wireless Bluetooth Earpods with Deep Bass Earphones, Long Playtime Headphones",
+      "category": "Electronics",
+      "price": 8899,
+      "old_price": 12960,
+      "discount_percent": 31,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/95/4322914/1.jpg?9774",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-01T02:27:23+00:00",
+      "link": "https://www.jumia.com.ng/mingde-era-earbuds-wireless-bluetooth-earpods-with-deep-bass-earphones-long-playtime-headphones-419223459.html"
     },
     {
       "id": "804af4126298d9d2",
@@ -7619,6 +8263,20 @@
       "link": "https://www.jumia.com.ng/samsung-galaxy-a08-6.7-4gb-ram-128gb-rom-6000mah-android-16-dark-blue-420535986.html"
     },
     {
+      "id": "e5702e312ff53d41",
+      "store": "Jumia",
+      "title": "Dou-color Men's Hip Hop T-Shirt-khaki",
+      "category": "Fashion",
+      "price": 4980,
+      "old_price": 7200,
+      "discount_percent": 30,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/89/0394214/1.jpg?3049",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-20T20:53:23+00:00",
+      "link": "https://www.jumia.com.ng/dou-color-mens-fashion-hip-hop-t-shirt-khaki-dou-color-mpg11319163.html"
+    },
+    {
       "id": "759431ddcb6115e6",
       "store": "Jumia",
       "title": "Dou-color Men's Thick Hip Hop T-shirt - White",
@@ -7659,20 +8317,6 @@
       "ends_at": null,
       "first_seen": "2026-12-19T23:09:42+00:00",
       "link": "https://www.jumia.com.ng/dou-color-mens-simple-spade-a-printed-short-sleeve-black-411103472.html"
-    },
-    {
-      "id": "6965d089c5b229fa",
-      "store": "Jumia",
-      "title": "Men's electronic watch, large screen, sports multi-functional, cool light, student internet celebrity watch",
-      "category": "Fashion",
-      "price": 4980,
-      "old_price": 7200,
-      "discount_percent": 30,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/71/6250914/1.jpg?6572",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-26T20:11:32+00:00",
-      "link": "https://www.jumia.com.ng/fashion-mens-electronic-watch-large-screen-sports-multi-functional-cool-light-student-internet-celebrity-watch-419052617.html"
     },
     {
       "id": "f33b14a58731e9cf",
@@ -8025,20 +8669,6 @@
       "link": "https://www.jumia.com.ng/yinowo-3-in-1-spray-window-squeegee-cleaner-scraper-window-squeegee-cleaner-tool-with-spray-bottle-for-shower-glass-mirrors-car-home-window-cleaner-tool-blue-420085927.html"
     },
     {
-      "id": "6458d47965f464fc",
-      "store": "Jumia",
-      "title": "Syinix 8.5KG Top Load Twin Tub Washing Machine (E8WTMG) + 2 years Warranty - Grey",
-      "category": "Home & Kitchen",
-      "price": 159999,
-      "old_price": 227621,
-      "discount_percent": 29,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/20/5369914/1.jpg?2282",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-12T04:37:27+00:00",
-      "link": "https://www.jumia.com.ng/syinix-8.5kg-top-load-twin-tub-washing-machine-e8wtmg-2-years-warranty-grey-419963502.html"
-    },
-    {
       "id": "760528b38cceec5a",
       "store": "Jumia",
       "title": "RichRipple 50000mah iPhone LED PowerBank ExterBattery USB Large Capacity Mirror Screen Portable for all Phones powerbank",
@@ -8051,20 +8681,6 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:14+00:00",
       "link": "https://www.jumia.com.ng/richripple-50000mah-iphone-led-powerbank-exterbattery-usb-large-capacity-mirror-screen-portable-for-all-phones-powerbank-404875330.html"
-    },
-    {
-      "id": "7c67223a6dc3fa0d",
-      "store": "Jumia",
-      "title": "Dou-color Men's 2-in-1 Short Sleeve & Shorts Set - Black, Polyester, Soft & Breathable",
-      "category": "Fashion",
-      "price": 8300,
-      "old_price": 11765,
-      "discount_percent": 29,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/85/6266143/1.jpg?0409",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-25T18:47:47+00:00",
-      "link": "https://www.jumia.com.ng/dou-color-mens-2-in-1-short-sleeve-shorts-set-black-polyester-soft-breathable-341662658.html"
     },
     {
       "id": "6335d7ef16af3bb4",
@@ -8165,6 +8781,20 @@
       "link": "https://www.jumia.com.ng/closeup-antibacterial-zinc-toothpaste-130g-x-6-99370522.html"
     },
     {
+      "id": "0475a78e31e40055",
+      "store": "Jumia",
+      "title": "NIVEA Dry Impact Roll-on For Men 72h- 50ml (Pack Of 2)",
+      "category": "Beauty & Health",
+      "price": 2910,
+      "old_price": 4085,
+      "discount_percent": 28,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/09/1713401/1.jpg?3147",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-11T21:14:58+00:00",
+      "link": "https://www.jumia.com.ng/dry-impact-roll-on-for-men-48h-50ml-pack-of-2-nivea-mpg1657708.html"
+    },
+    {
       "id": "c75137a3cf38eb7c",
       "store": "Jumia",
       "title": "Indomie REGULA CHICKEN  70G - 1 Carton",
@@ -8233,20 +8863,6 @@
       "ends_at": null,
       "first_seen": "2026-12-08T15:38:13+00:00",
       "link": "https://www.jumia.com.ng/djack-massive-8000w-rechargeable-public-address-system-2-microphone-1-year-warranty-419933758.html"
-    },
-    {
-      "id": "fcbf5351b47c48e8",
-      "store": "Jumia",
-      "title": "Hikers 43'' Inches Smart Frameless A+ Panel FHD  Smart LED TV-Black + 12 MONTHS WARRANTY",
-      "category": "Electronics",
-      "price": 206666,
-      "old_price": 288000,
-      "discount_percent": 28,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/22/2758814/1.jpg?5928",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-11T21:13:56+00:00",
-      "link": "https://www.jumia.com.ng/43-inch-frameless-android-smart-fhd-led-tv-black-one-year-warranty-hikers-mpg11528611.html"
     },
     {
       "id": "99f00240681916f4",
@@ -8347,6 +8963,20 @@
       "link": "https://www.jumia.com.ng/power-oil-bottle-1.4l-420054167.html"
     },
     {
+      "id": "c41cdb042540aa31",
+      "store": "Jumia",
+      "title": "NIVEA Watimagbo Pack- Perfect & Radiant Body Lotion - 400ml (Pack of 3)",
+      "category": "Beauty & Health",
+      "price": 12105,
+      "old_price": 16840,
+      "discount_percent": 28,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/47/9023401/1.jpg?5498",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-12T12:58:39+00:00",
+      "link": "https://www.jumia.com.ng/watimagbo-pack-natural-fairness-clarifiant-lotion-400mlpack-of-3-nivea-mpg1657720.html"
+    },
+    {
       "id": "97986696cb242547",
       "store": "Jumia",
       "title": "NIVEA Perfect & Radiant Body Lotion For Women - 400ml (Pack Of 2)",
@@ -8429,6 +9059,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:14:58+00:00",
       "link": "https://www.jumia.com.ng/rexona-women-shower-fresh-roll-on-deodorant-46ml-292349204.html"
+    },
+    {
+      "id": "20efdc9f86eeac40",
+      "store": "Jumia",
+      "title": "Multi-function Mobile Phone Head Mount Harness Strap Holder, Head Strap for Filming Video, Adjustable Cell Phone Clip Holder Selfie Fixation Bracket Fit",
+      "category": "Electronics",
+      "price": 5990,
+      "old_price": 8300,
+      "discount_percent": 27,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/09/9971024/1.jpg?0123",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-24T00:28:42+00:00",
+      "link": "https://www.jumia.com.ng/generic-multi-function-mobile-phone-head-mount-harness-strap-holder-head-strap-for-filming-video-adjustable-cell-phone-clip-holder-selfie-fixation-bracket-fit-420179990.html"
     },
     {
       "id": "2e57a5a3b605ff7d",
@@ -8683,20 +9327,6 @@
       "link": "https://www.jumia.com.ng/bella-bellina-rosso-sweet-italian-red-wine-750ml-x1-420081056.html"
     },
     {
-      "id": "02b3c86718fcfab3",
-      "store": "Jumia",
-      "title": "Itel 4000mAh Foldable Rechargeable Fan with LED Light",
-      "category": "Home & Kitchen",
-      "price": 21990,
-      "old_price": 30000,
-      "discount_percent": 26,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/21/5059304/1.jpg?1107",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-17T18:52:59+00:00",
-      "link": "https://www.jumia.com.ng/itel-4000mah-foldable-rechargeable-fan-with-led-light-403950512.html"
-    },
-    {
       "id": "9774b27a79469acc",
       "store": "Jumia",
       "title": "Xiaomi MI Redmi 20000mAh 18W Fast Charge Power Bank - BLACK",
@@ -8793,6 +9423,20 @@
       "ends_at": null,
       "first_seen": "2026-12-01T02:27:54+00:00",
       "link": "https://www.jumia.com.ng/dou-color-mens-brown-polo-shirt-business-t-shirt-sizes-s-xxxl-273206962.html"
+    },
+    {
+      "id": "a6d150e86217da1c",
+      "store": "Jumia",
+      "title": "NIVEA UV Sunscreen Face Shine Control SPF 50 - 40ml",
+      "category": "Beauty & Health",
+      "price": 6775,
+      "old_price": 9185,
+      "discount_percent": 26,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/67/7195024/1.jpg?3724",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-18T15:05:24+00:00",
+      "link": "https://www.jumia.com.ng/nivea-uv-sunscreen-face-shine-control-spf-50-40ml-420591776.html"
     },
     {
       "id": "9229b4d351ce2989",
@@ -9327,6 +9971,20 @@
       "link": "https://www.jumia.com.ng/vaseline-blueseal-original-petroleum-jelly-50ml-pack-of-2-84262094.html"
     },
     {
+      "id": "12e7d0113ba0faba",
+      "store": "Jumia",
+      "title": "Dou-color Men's 2-in-1 short sleeved T-shirt and shorts set - white green",
+      "category": "Fashion",
+      "price": 8800,
+      "old_price": 11520,
+      "discount_percent": 23,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/24/9796814/1.jpg?0014",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-06T22:49:50+00:00",
+      "link": "https://www.jumia.com.ng/dou-color-mens-2-in-1-short-sleeved-t-shirt-and-shorts-set-white-green-418697942.html"
+    },
+    {
       "id": "ba392279b114d695",
       "store": "Jumia",
       "title": "New Age 44000mAh Turbo-Ultra 4 Fast 22.5W Digital Dispay Type-C In-put & Out-put Power-Bank + LED Torch-Light",
@@ -9409,6 +10067,20 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:14:02+00:00",
       "link": "https://www.jumia.com.ng/zealot-s38-3d-hifi-stereo-sound-bluetooth-powerful-speaker-418728344.html"
+    },
+    {
+      "id": "3a5a8a97cbdb6a3b",
+      "store": "Jumia",
+      "title": "MIDIA  ladies evening sandals  women's pointed toe high heels Large size-black",
+      "category": "Fashion",
+      "price": 13900,
+      "old_price": 18000,
+      "discount_percent": 22,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/37/3890914/1.jpg?2961",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-11-25T14:32:50+00:00",
+      "link": "https://www.jumia.com.ng/fashion-midia-ladies-evening-sandals-womens-pointed-toe-high-heels-large-size-black-419098373.html"
     },
     {
       "id": "23acc9c1cd19f026",
@@ -9579,20 +10251,6 @@
       "link": "https://www.jumia.com.ng/poco-c71-6.88-4gb-ram-64gb-rom-android-15-black-420193819.html"
     },
     {
-      "id": "e5702e312ff53d41",
-      "store": "Jumia",
-      "title": "Dou-color Men's Hip Hop T-Shirt-khaki",
-      "category": "Fashion",
-      "price": 5600,
-      "old_price": 7200,
-      "discount_percent": 22,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/89/0394214/1.jpg?3049",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-20T20:53:23+00:00",
-      "link": "https://www.jumia.com.ng/dou-color-mens-fashion-hip-hop-t-shirt-khaki-dou-color-mpg11319163.html"
-    },
-    {
       "id": "7248ef997b003c85",
       "store": "Jumia",
       "title": "Men's Breathable Mesh Half-Sneaker Mule - Cream",
@@ -9652,11 +10310,11 @@
       "id": "9774ec1bc2cd912c",
       "store": "Jumia",
       "title": "Rexona Men Xtra Cool 46ml( Pack of 3)",
-      "category": "Beauty & Health",
+      "category": "Groceries",
       "price": 3830,
       "old_price": 4908,
       "discount_percent": 21,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/30/7684004/1.jpg?1783",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/30/7684004/1.jpg?1783",
       "promo_code": null,
       "ends_at": null,
       "first_seen": "2026-11-03T13:26:41+00:00",
@@ -9703,20 +10361,6 @@
       "ends_at": null,
       "first_seen": "2026-12-28T06:52:29+00:00",
       "link": "https://www.jumia.com.ng/cyfaza-shoe-organizer-rack-9-levels-for-54-pairs-black-metal-storage-rack-402560634.html"
-    },
-    {
-      "id": "50bcd3efd10ebe46",
-      "store": "Jumia",
-      "title": "Xiaomi  Redmi 15C 6.9'' 8GBRAM/256GB ROM Android 15 -Blue",
-      "category": "Phones",
-      "price": 234376,
-      "old_price": 300000,
-      "discount_percent": 21,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/90/5736814/1.jpg?9531",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-23T13:01:14+00:00",
-      "link": "https://www.jumia.com.ng/xiaomi-redmi-15c-6.9-8gbram256gb-rom-android-15-blue-418637509.html"
     },
     {
       "id": "4c20d07acec2339b",
@@ -9845,6 +10489,20 @@
       "link": "https://www.jumia.com.ng/dou-color-mens-american-retro-the-boston-letter-graphic-relaxed-short-sleeve-t-shirt-beige-crew-neck-drop-shoulder-casual-top-418699203.html"
     },
     {
+      "id": "814d19daddceb424",
+      "store": "Jumia",
+      "title": "MIDIA  ladies evening sandals  women's pointed toe high heels Large size-red",
+      "category": "Fashion",
+      "price": 14200,
+      "old_price": 18000,
+      "discount_percent": 21,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/53/9790914/1.jpg?4639",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-09T01:55:42+00:00",
+      "link": "https://www.jumia.com.ng/fashion-midia-ladies-evening-sandals-womens-pointed-toe-high-heels-large-size-red-419097935.html"
+    },
+    {
       "id": "4c86b05761f35431",
       "store": "Jumia",
       "title": "Molfix Molfix Pants Mini 96 Pcs",
@@ -9950,7 +10608,7 @@
       "price": 24950,
       "old_price": 31507,
       "discount_percent": 20,
-      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/89/4111304/1.jpg?8331",
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/89/4111304/1.jpg?8331",
       "promo_code": null,
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:48+00:00",
@@ -10025,6 +10683,34 @@
       "ends_at": null,
       "first_seen": "2026-10-11T21:14:25+00:00",
       "link": "https://www.jumia.com.ng/royco-beef-mandara-4g-x-100-419931256.html"
+    },
+    {
+      "id": "a36c2e3967cbe0bf",
+      "store": "Jumia",
+      "title": "HITHIUM 1kWh Power Station - Solar charge + Power for TV/Fan/Wifi",
+      "category": "Home & Kitchen",
+      "price": 244999,
+      "old_price": 307711,
+      "discount_percent": 20,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/45/5281904/1.jpg?9012",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:34+00:00",
+      "link": "https://www.jumia.com.ng/1kwh-power-station-solar-charge-power-for-tvfanwifi-hithium-mpg11962132.html"
+    },
+    {
+      "id": "50bcd3efd10ebe46",
+      "store": "Jumia",
+      "title": "Xiaomi  Redmi 15C 6.9'' 8GBRAM/256GB ROM Android 15 -Blue",
+      "category": "Phones",
+      "price": 238876,
+      "old_price": 300000,
+      "discount_percent": 20,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/90/5736814/1.jpg?9531",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:01:14+00:00",
+      "link": "https://www.jumia.com.ng/xiaomi-redmi-15c-6.9-8gbram256gb-rom-android-15-blue-418637509.html"
     },
     {
       "id": "be8fd2edd693c5fa",
@@ -10179,20 +10865,6 @@
       "ends_at": null,
       "first_seen": "2026-12-08T15:38:13+00:00",
       "link": "https://www.jumia.com.ng/samsung-bespoke-ai-top-load-washer-super-speed-17kg-419437679.html"
-    },
-    {
-      "id": "69154662af6f5120",
-      "store": "Jumia",
-      "title": "FOOMEE AB25 20000mAh Portable Power Bank,Dual Light,Built-in Type-C Cable,5 Output",
-      "category": "Phones",
-      "price": 15999,
-      "old_price": 19900,
-      "discount_percent": 19,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/59/6860914/1.jpg?8496",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-30T20:56:44+00:00",
-      "link": "https://www.jumia.com.ng/foomee-ab25-20000mah-portable-power-bankdual-lightbuilt-in-type-c-cable5-output-419068695.html"
     },
     {
       "id": "934e0fdd7fad4472",
@@ -10391,6 +11063,20 @@
       "link": "https://www.jumia.com.ng/asus-vivobook-s14-amd-ryzen-ai-7-445-16gb-ram-512gb-ssd-14-inches-wuxga-1920-x-1200-oled-win-11-home-silver-with-perfect-warranty-m3407ga-419758255.html"
     },
     {
+      "id": "de51f2be58c884c3",
+      "store": "Jumia",
+      "title": "Raiku R905 Wireless Keyboard and Mouse Combo",
+      "category": "Other",
+      "price": 28000,
+      "old_price": 34500,
+      "discount_percent": 18,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/33/7084614/1.jpg?6996",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/generic-raiku-r905-wireless-keyboard-and-mouse-combo-416480733.html"
+    },
+    {
       "id": "e57b0a5e7558475c",
       "store": "Jumia",
       "title": "Samsung Galaxy A18 6.7\" 6GB RAM/128GB ROM Android 17 5000mah - Light Blue",
@@ -10468,7 +11154,7 @@
       "price": 139222,
       "old_price": 171000,
       "discount_percent": 18,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/59/7398814/1.jpg?0170",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/59/7398814/1.jpg?0170",
       "promo_code": null,
       "ends_at": null,
       "first_seen": "2026-10-11T21:13:56+00:00",
@@ -10655,6 +11341,20 @@
       "ends_at": null,
       "first_seen": "2026-10-23T13:01:34+00:00",
       "link": "https://www.jumia.com.ng/bluewave-energy-solar-generator-500w1000wh-f1000-420352168.html"
+    },
+    {
+      "id": "5a9de5e345181283",
+      "store": "Jumia",
+      "title": "Xiaomi Redmi Note 17 PRO 5G 6.83\" 8GB 256GB Dual SIM 8340mAh FHD+ AMOLED display- Black",
+      "category": "Phones",
+      "price": 535835,
+      "old_price": 650000,
+      "discount_percent": 17,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/36/9446024/1.jpg?3380",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-18T15:05:37+00:00",
+      "link": "https://www.jumia.com.ng/xiaomi-redmi-note-17-pro-5g-6.83-8gb-256gb-dual-sim-8340mah-fhd-amoled-display-black-420644963.html"
     },
     {
       "id": "b2bc5dfceb5c0671",
@@ -10951,6 +11651,20 @@
       "link": "https://www.jumia.com.ng/colasolar-cola-2000-solar-generator-power-bank-419742436.html"
     },
     {
+      "id": "300008674ace08f8",
+      "store": "Jumia",
+      "title": "Sun King HomePlus Pro Solar Home Light System (Fast Phone Charger + 4 Room Lights)",
+      "category": "Home & Kitchen",
+      "price": 88060,
+      "old_price": 105100,
+      "discount_percent": 16,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/31/1366804/1.jpg?6172",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-12T00:46:04+00:00",
+      "link": "https://www.jumia.com.ng/sun-king-homeplus-pro-solar-home-light-system-fast-phone-charger-4-room-lights-408663113.html"
+    },
+    {
       "id": "9027688ed2cd7bd3",
       "store": "Jumia",
       "title": "NEW 2 in 1 Electric Hot Comb Curler Brush Multifunction Professional Hair Straightener",
@@ -11245,6 +11959,20 @@
       "link": "https://www.jumia.com.ng/samsung-galaxy-a18-6.7-8gb-ram256gb-rom-android-17-5000mah-light-blue-420535991.html"
     },
     {
+      "id": "691a15556dd228a4",
+      "store": "Jumia",
+      "title": "Nine 6Pcs Simple Style Ceramic Glass Bowl Plate (M-002b)",
+      "category": "Other",
+      "price": 6156,
+      "old_price": 7200,
+      "discount_percent": 14,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/41/6098804/1.jpg?6623",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-12-28T19:11:30+00:00",
+      "link": "https://www.jumia.com.ng/nine-6pcs-simple-style-ceramic-glass-bowl-plate-m-002b-408890614.html"
+    },
+    {
       "id": "6ae44d5bde8c5838",
       "store": "Jumia",
       "title": "Knorr Beef Bouillon Seasoning Cubes 50X8g Triple Pack",
@@ -11411,6 +12139,20 @@
       "ends_at": null,
       "first_seen": "2026-11-27T13:58:19+00:00",
       "link": "https://www.jumia.com.ng/jameson-irish-whiskey-70cl-free-5k-airtime-voucher-96806464.html"
+    },
+    {
+      "id": "e3efc594d61ed956",
+      "store": "Jumia",
+      "title": "Mi+ (MIJ-4310) 43'' Inches Digital Satellite (Built-in digital tuner, No Decoder Needed) TV - Frameless Full HD LED TV - HDMI - USB - Black + 12 MONTHS WARRANTY",
+      "category": "Electronics",
+      "price": 177895,
+      "old_price": 205511,
+      "discount_percent": 13,
+      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/35/4686814/1.jpg?6062",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-11T21:13:56+00:00",
+      "link": "https://www.jumia.com.ng/mi-mij-4310-43-inches-digital-satellite-built-in-digital-tuner-no-decoder-needed-tv-frameless-full-hd-led-tv-hdmi-usb-black-12-months-warranty-418686453.html"
     },
     {
       "id": "533bdd568c3c4c17",
@@ -11595,20 +12337,6 @@
       "link": "https://www.jumia.com.ng/terra-crayfish-seasoning-cube-20-x-60-418806588.html"
     },
     {
-      "id": "d4a0fee4d1afa540",
-      "store": "Jumia",
-      "title": "Boscon Auto Ignition Table Top Gas Cooker-2 Burner-Black BOS-GS012",
-      "category": "Home & Kitchen",
-      "price": 16645,
-      "old_price": 19024,
-      "discount_percent": 12,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/63/0626404/1.jpg?5536",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-10-12T00:46:06+00:00",
-      "link": "https://www.jumia.com.ng/auto-ignition-table-top-gas-cooker-2-burner-black-boscon-mpg10684124.html"
-    },
-    {
       "id": "8646df8991ec59bb",
       "store": "Jumia",
       "title": "Godrej Aer Power Pocket Fragrance Lemon tangy delight 6 in 1 pack",
@@ -11733,6 +12461,20 @@
       "ends_at": null,
       "first_seen": "2026-10-12T00:46:13+00:00",
       "link": "https://www.jumia.com.ng/cognac-vs-single-distillery-70cl-martell-mpg1657589.html"
+    },
+    {
+      "id": "e421245fa9b27446",
+      "store": "Jumia",
+      "title": "Hands-free magnifying loupe with two LED lights (8x, 15x, and 23x magnification)",
+      "category": "Beauty & Health",
+      "price": 30988,
+      "old_price": 35280,
+      "discount_percent": 12,
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/48/7655914/1.jpg?0856",
+      "promo_code": null,
+      "ends_at": null,
+      "first_seen": "2026-10-23T13:02:14+00:00",
+      "link": "https://www.jumia.com.ng/generic-hands-free-magnifying-loupe-with-two-led-lights-8x-15x-and-23x-magnification-419556784.html"
     },
     {
       "id": "6aaed886e60e5a4e",
@@ -11924,7 +12666,7 @@
       "price": 311499,
       "old_price": 350000,
       "discount_percent": 11,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/61/0258914/1.jpg?9373",
+      "image": "https://ng.jumia.is/unsafe/fit-in/300x300/filters:fill(white)/product/61/0258914/1.jpg?9373",
       "promo_code": null,
       "ends_at": null,
       "first_seen": "2026-12-25T11:37:25+00:00",
@@ -12013,20 +12755,6 @@
       "ends_at": null,
       "first_seen": "2026-11-04T13:27:55+00:00",
       "link": "https://www.jumia.com.ng/sun-king-homeplus-max-solar-home-light-system-a-powerful-solar-kit-supports-laptop-charging-with-battery-chargeable-by-solar-or-grid-power-419332395.html"
-    },
-    {
-      "id": "20efdc9f86eeac40",
-      "store": "Jumia",
-      "title": "Multi-function Mobile Phone Head Mount Harness Strap Holder, Head Strap for Filming Video, Adjustable Cell Phone Clip Holder Selfie Fixation Bracket Fit",
-      "category": "Electronics",
-      "price": 7399,
-      "old_price": 8300,
-      "discount_percent": 10,
-      "image": "https://ng.jumia.is/unsafe/fit-in/520x520/filters:fill(white)/product/09/9971024/1.jpg?0123",
-      "promo_code": null,
-      "ends_at": null,
-      "first_seen": "2026-12-24T00:28:42+00:00",
-      "link": "https://www.jumia.com.ng/generic-multi-function-mobile-phone-head-mount-harness-strap-holder-head-strap-for-filming-video-adjustable-cell-phone-clip-holder-selfie-fixation-bracket-fit-420179990.html"
     },
     {
       "id": "bd589575000190dc",
@@ -12168,49 +12896,49 @@
     },
     {
       "id": "travel-abv-lon",
-      "title": "Abuja to London one-way flight, 21 Jan (2 stops)",
+      "title": "Abuja to London one-way flight, 28 Jan (2 stops)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 612310,
-      "old_price": 612310,
+      "price": 612308,
+      "old_price": 612308,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/ABV2101LON1?t=WB18005589001800685200002165ABVLOSKGLLHR_6322992307815a6ff6f9856f4009e04e_36598&search_date=21122026&expected_price_uuid=01a29774-8df3-8030-25d5-8081282f3c52&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZYmMCQdoQMyIBFV-nGLOhg&expected_price_source=share&expected_price_currency=ngn&expected_price=612310&marker=585767",
+      "link": "https://www.aviasales.com/search/ABV2801LON1?t=WB18011637001801290000002165ABVLOSKGLLHR_b13af6ec96df05a81427ccd01267b146_36054&search_date=28122026&expected_price_uuid=01a2bb16-6099-8030-a1f3-41ba3475cf1b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZYmMCQdoQMyIBFV-nGLOhg&expected_price_source=share&expected_price_currency=ngn&expected_price=612308&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZjVkOGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4ZmI0ZDkiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkFCViDihpIgTE9OPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+QWJ1amEgdG8gTG9uZG9uPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzNzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+4pyIIEZMSUdIVCBERUFMPC90ZXh0Pjwvc3ZnPg==",
       "ends_at": null
     },
     {
       "id": "travel-lon-los",
-      "title": "London to Lagos one-way flight, 21 Mar (2 stops)",
+      "title": "London to Lagos one-way flight, 11 Jan (3 stops)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 486540,
-      "old_price": 486540,
+      "price": 531048,
+      "old_price": 531048,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LON2103LOS1?t=AT18056118001805738700002055STNVCECMNLOS_b7ef6e4c4cad461789f92f22caa79c91_28940&search_date=21122026&expected_price_uuid=01a29851-b0e2-8031-679b-2f235986eea8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o8NZVGbw-keOY32kTkz1nw&expected_price_source=share&expected_price_currency=ngn&expected_price=486540&marker=585767",
+      "link": "https://www.aviasales.com/search/LON1101LOS1?t=AT17996922001799818200002040LTNKRKVCECMNLOS_9b4914db87f6a7982c97d7bf7a82cafb_31251&search_date=23122026&expected_price_uuid=01a2a30a-d45b-8030-e1fc-81ddb2c65f1b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4U3UU8iWiWR9zEnM8HvPDw&expected_price_source=share&expected_price_currency=ngn&expected_price=531048&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwZjdhNGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3ZmQxYTYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPTiDihpIgTE9TPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TG9uZG9uIHRvIExhZ29zPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIzNzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iI2ZmZiI+4pyIIEZMSUdIVCBERUFMPC90ZXh0Pjwvc3ZnPg==",
       "ends_at": null
     },
     {
       "id": "travel-los-dxb",
-      "title": "Lagos to Dubai one-way flight, 01 Jan (direct)",
+      "title": "Lagos to Dubai one-way flight, 21 Jan (1 stop)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 679622,
-      "old_price": 679622,
+      "price": 650330,
+      "old_price": 650330,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LOS0101DXB1?t=EK17988267001798864500000450LOSDXB_992a09eea1cb0f42d1b4c2daa7a44efe_39995&search_date=25122026&expected_price_uuid=01a2ac6b-3926-8040-20d8-3638fe3ab0d9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=EliGva1iR3SO-6J2KsxfYw&expected_price_source=share&expected_price_currency=ngn&expected_price=679622&marker=585767",
+      "link": "https://www.aviasales.com/search/LOS2101DXB1?t=KQ18005733001800664200001335LOSNBODXB_b01f4b4aeea703acf67e2e6d1fcd6e01_38447&search_date=28122026&expected_price_uuid=01a2bd59-acbd-8031-6e3a-89272348c4fa&static_fare_key=TY%7CP1_JW%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=a2iXVb0bpObpbI7taVfYjw&expected_price_source=share&expected_price_currency=ngn&expected_price=650330&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNiODY0MWQiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmM2MwNmIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPUyDihpIgRFhCPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TGFnb3MgdG8gRHViYWk8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjM3MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIj7inIggRkxJR0hUIERFQUw8L3RleHQ+PC9zdmc+",
       "ends_at": null
     },
     {
       "id": "travel-los-acc",
-      "title": "Lagos to Accra one-way flight, 25 Feb (direct)",
+      "title": "Lagos to Accra one-way flight, 22 Jan (direct)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 261866,
-      "old_price": 261866,
+      "price": 256921,
+      "old_price": 256921,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LOS2502ACC1?t=UN18035469001803546900000060LOSACC_64315d6624506989f5f025391c0fc4ba_15373&search_date=26122026&expected_price_uuid=01a2b043-ad9a-8030-eb14-f2af72ddd499&static_fare_key=TY%7CP1%7CH0%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=50dmaUGueko5IQD5OOytqQ&expected_price_source=share&expected_price_currency=ngn&expected_price=261866&marker=585767",
+      "link": "https://www.aviasales.com/search/LOS2201ACC1?t=UN18006093001800609300000060LOSACC_4e7f987a54aab285e22f423371c4847b_15189&search_date=28122026&expected_price_uuid=01a2bd6d-10b5-8040-a291-d22b74bf3894&static_fare_key=TY%7CP1%7CH0%7CL1_1_30%7CCH0%7CR0%7CTBC1&itinerary_key=50dmaUGueko5IQD5OOytqQ&expected_price_source=share&expected_price_currency=ngn&expected_price=256921&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNhOTQxMmMiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmMGEwN2EiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPUyDihpIgQUNDPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TGFnb3MgdG8gQWNjcmE8L3RleHQ+PHRleHQgeD0iMzIiIHk9IjM3MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjZmZmIj7inIggRkxJR0hUIERFQUw8L3RleHQ+PC9zdmc+",
       "ends_at": null
     },
@@ -12231,10 +12959,10 @@
       "title": "Lagos to Port Harcourt one-way flight, 04 Sep (direct)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 63103,
-      "old_price": 63103,
+      "price": 50240,
+      "old_price": 50240,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/LOS0409PHC1?t=Q918200757001820081100000090LOSPHC_badac5f8225997f305ba938bc3434da0_3748&search_date=24122026&expected_price_uuid=01a2a6ec-c43f-8030-6d31-5006a48b8df7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y3cdo5LTuQ4lYFUoB3yBSQ&expected_price_source=share&expected_price_currency=ngn&expected_price=63103&marker=585767",
+      "link": "https://www.aviasales.com/search/LOS0409PHC1?t=Q918200757001820081100000090LOSPHC_badac5f8225997f305ba938bc3434da0_2952&search_date=28122026&expected_price_uuid=01a2bbdc-8155-8040-a2b0-3a283246f27e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y3cdo5LTuQ4lYFUoB3yBSQ&expected_price_source=share&expected_price_currency=ngn&expected_price=50240&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMyZDZjOGYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM4Y2NiZTAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkxPUyDihpIgUEhDPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+TGFnb3MgdG8gUG9ydCBIYXJjb3VydDwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMzcyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPuKciCBGTElHSFQgREVBTDwvdGV4dD48L3N2Zz4=",
       "ends_at": null
     },
@@ -12252,13 +12980,13 @@
     },
     {
       "id": "travel-hou-los",
-      "title": "Houston to Lagos one-way flight, 01 Jan (1 stop)",
+      "title": "Houston to Lagos one-way flight, 28 Feb (2 stops)",
       "category": "Travel",
       "store": "Aviasales",
-      "price": 1307178,
-      "old_price": 1307178,
+      "price": 732773,
+      "old_price": 732773,
       "promo_code": null,
-      "link": "https://www.aviasales.com/search/HOU0101LOS1?t=TK17988372001799007300002415IAHISTLOS_c0548f9644d1e18261969d22f6e396ba_76926&search_date=25122026&expected_price_uuid=01a2abc5-87fe-8030-a6cc-34b4ffc47c49&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=IYFDgtqqmAj0dPfI219RVg&expected_price_source=share&expected_price_currency=ngn&expected_price=1307178&marker=585767",
+      "link": "https://www.aviasales.com/search/HOU2802LOS1?t=QR18038416801803973500001777HOUDFWDOHLOS_d4e60d414f7dfbbbb97374219d595727_43321&search_date=28122026&expected_price_uuid=01a2bd63-3086-8040-2ff9-814955959f7b&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=n4ijpRtP_xFIXYikkjxtGg&expected_price_source=share&expected_price_currency=ngn&expected_price=732773&marker=585767",
       "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIj48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMwZjdhNGEiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiM3ZmQxYTYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iNDAwIiBoZWlnaHQ9IjQwMCIgZmlsbD0idXJsKCNnKSIvPjxjaXJjbGUgY3g9IjMzNSIgY3k9IjE2NSIgcj0iMzAiIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii4yNSIvPjxwYXRoIGQ9Ik00MCAyNTAgUTIwMCAxMjAgMzYwIDIwMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1kYXNoYXJyYXk9IjIgMTAiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjgiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyNTAgMTUwKSByb3RhdGUoMTUpIiBmaWxsPSIjZmZmIj48cGF0aCBkPSJNLTM4IC00IEwyMiAtNCBRMzggLTQgNDIgMCBRMzggNCAyMiA0IEwtMzggNCBRLTQyIDAgLTM4IC00WiIvPjxwYXRoIGQ9Ik0tMiAtMyBMLTIwIC0zNCBMLTEwIC0zNCBMMTYgLTNaIi8+PHBhdGggZD0iTS0yIDMgTC0yMCAzNCBMLTEwIDM0IEwxNiAzWiIvPjxwYXRoIGQ9Ik0tMzQgLTMgTC00MiAtMTYgTC0zNiAtMTYgTC0yNiAtM1oiLz48cGF0aCBkPSJNLTM0IDMgTC00MiAxNiBMLTM2IDE2IEwtMjYgM1oiLz48L2c+PGcgZmlsbD0iIzAwMCIgb3BhY2l0eT0iLjIyIj48cmVjdCB4PSIwIiB5PSIzMzAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI3MCIgcng9IjIiLz48cmVjdCB4PSIzMCIgeT0iMjkwIiB3aWR0aD0iMzMiIGhlaWdodD0iMTEwIiByeD0iMiIvPjxyZWN0IHg9IjY3IiB5PSIzMTUiIHdpZHRoPSIyOCIgaGVpZ2h0PSI4NSIgcng9IjIiLz48cmVjdCB4PSI5OSIgeT0iMjYwIiB3aWR0aD0iMzUiIGhlaWdodD0iMTQwIiByeD0iMiIvPjxyZWN0IHg9IjEzOCIgeT0iMzQwIiB3aWR0aD0iMzAiIGhlaWdodD0iNjAiIHJ4PSIyIi8+PHJlY3QgeD0iMTcyIiB5PSIyODAiIHdpZHRoPSIzNyIgaGVpZ2h0PSIxMjAiIHJ4PSIyIi8+PHJlY3QgeD0iMjEzIiB5PSIzMDUiIHdpZHRoPSIzMiIgaGVpZ2h0PSI5NSIgcng9IjIiLz48cmVjdCB4PSIyNDkiIHk9IjI1MCIgd2lkdGg9IjI3IiBoZWlnaHQ9IjE1MCIgcng9IjIiLz48cmVjdCB4PSIyODAiIHk9IjMyNSIgd2lkdGg9IjM0IiBoZWlnaHQ9Ijc1IiByeD0iMiIvPjxyZWN0IHg9IjMxOCIgeT0iMjk1IiB3aWR0aD0iMjkiIGhlaWdodD0iMTA1IiByeD0iMiIvPjxyZWN0IHg9IjM1MSIgeT0iMzM1IiB3aWR0aD0iMzYiIGhlaWdodD0iNjUiIHJ4PSIyIi8+PHJlY3QgeD0iMzkxIiB5PSIyNzUiIHdpZHRoPSIzMSIgaGVpZ2h0PSIxMjUiIHJ4PSIyIi8+PHJlY3QgeD0iNDI2IiB5PSIzMTAiIHdpZHRoPSIyNiIgaGVpZ2h0PSI5MCIgcng9IjIiLz48L2c+PHRleHQgeD0iMzIiIHk9IjcwIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNTIiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPkhPVSDihpIgTE9TPC90ZXh0Pjx0ZXh0IHg9IjMyIiB5PSIxMDgiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIyNCIgZmlsbD0iI2ZmZiI+SG91c3RvbiB0byBMYWdvczwvdGV4dD48dGV4dCB4PSIzMiIgeT0iMzcyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMjAiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiNmZmYiPuKciCBGTElHSFQgREVBTDwvdGV4dD48L3N2Zz4=",
       "ends_at": null
     },
